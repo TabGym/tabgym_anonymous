@@ -6,7 +6,7 @@ Tabular foundation models (TFMs) are pretrained and evaluated on tasks with thou
 In few-shot settings where statistical evidence is scarce, a crucial complementary signal lies in column names and table semantics, which leading TFMs do not natively leverage.
 Tabular language models (TLMs), LLMs post-trained on tabular data, can exploit these priors.
 Yet existing approaches remain largely limited to classification up to 32-shot, while struggling to scale and underperforming on regression.
-We introduce \textbf{TabGym}, a unified framework for post-training and evaluating TLMs on few-shot tabular learning.
+We introduce **TabGym**, a unified framework for post-training and evaluating TLMs on few-shot tabular learning.
 Across over 200 training runs, we vary 13 different design axes to study scaling laws, analyze the use of semantic priors, and establish best practices for TLM training.
 
 ![A table, its prompt and the class probabilities that the LLM gives in one forward pass](docs/static/images/method.png)
