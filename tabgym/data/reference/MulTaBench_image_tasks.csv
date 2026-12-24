@@ -1,0 +1,21 @@
+slug,dataset_id,target,task_type,problem_type,num_rows,num_features,num_classes,modality,eligible,exclusion_reason,kaggle_version,image_col
+multabench-amazon-bestseller,REG_IMAGE_AMAZON_BEST_SELLER,price,reg,regression,3488,5,,image,True,,1,photo_url
+multabench-amazon-packages,REG_IMAGE_AMAZON_PACKAGES,Total Weight in Pounds,reg,regression,46398,3,,image,True,,1,Amazon bin
+multabench-cbis-ddsm,MUL_IMAGE_BREAST_CANCER_CBIS_DDSM,breast_density,cls,multiclass,1696,9,4,image,True,,1,image file path
+multabench-celeb-attractiveness,BIN_IMAGE_CELEB_ATTRACTIVENESS,Attractive,cls,binary,99999,40,2,image,True,,1,image_id
+multabench-chexpert,MUL_IMAGE_CHEXPERT_X_RAY_CHEST,Cardiomegaly,cls,multiclass,46437,18,3,image,True,,1,X-Ray Image
+multabench-csgo-skin,MUL_IMAGE_CSGO_SKIN_PRICE,Price_Category,cls,multiclass,956,5,10,image,True,,1,Image Path
+multabench-flower-bouquets,MUL_IMAGE_FLOWER_BOUQUETS,girlfriend_rating,cls,multiclass,600,5,5,image,True,,1,image_name
+multabench-glaucoma-smdg,MUL_IMAGE_GLAUCOMA_SMDG,types,cls,multiclass,12449,9,3,image,True,,1,fundus
+multabench-hateful-meme,BIN_IMAGE_HATEFUL_MEME,label,cls,binary,9000,21,2,image,True,,1,img
+multabench-hnm-fashion,REG_IMAGE_HNM_FASHION,AvgConsumerAge,reg,regression,104072,14,,image,True,,1,ProductPic
+multabench-hubmap-hpa,MUL_IMAGE_HUBMAP_HPA_HACKING_HUMAN_BODY,age,cls,multiclass,12581,7,10,image,True,,1,biopsy
+multabench-justin-instagram,MUL_IMAGE_JUSTIN_INSTAGRAM,username,cls,multiclass,10319,7,5,image,True,,1,display_picture_url
+multabench-khaadi-clothes,REG_IMAGE_KHAADI_CLOTHES,Price,reg,regression,400,4,,image,True,,1,img
+multabench-letterboxd-movies,REG_IMAGE_LETTERBOXD_MOVIES,rating,reg,regression,12564,27,,image,True,,1,poster
+multabench-mammography-cmmd,BIN_IMAGE_MAMMOGRAPHY_CMMD,Classification,cls,binary,5202,5,2,image,True,,1,Path
+multabench-mango-mass,REG_IMAGE_MANGO_MASS,Mass(kg),reg,regression,546,3,,image,True,,1,Fruit No
+multabench-mkphoto-bots,REG_IMAGE_MKPHOTO_BOT_DETECTIONS,TrustNZ_IDNNZ,reg,regression,13748,9,,image,True,,1,image
+multabench-painting-price,REG_IMAGE_PAINTING_PRICE,price,reg,regression,12369,248,,image,True,,1,image_url
+multabench-petfinder,MUL_IMAGE_PETFINDER,AGE_BIN,cls,multiclass,14652,22,8,image,True,,1,Pet Image
+multabench-zooscan-zooplankton,MUL_IMAGE_ZOOSCAN_ZOOPLANKTON,taxon_cat,cls,multiclass,100000,29,10,image,True,,1,object_image

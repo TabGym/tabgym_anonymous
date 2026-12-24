@@ -1,0 +1,96 @@
+{
+  "stage": "direct_sft",
+  "base_model_name_or_path": "Qwen/Qwen3.5-9B",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "task_types": [
+    "classification"
+  ],
+  "train_artifact_dir": "${TABGYM_ARTIFACT_ROOT}/scale-end-v1/corpora/classification-256k-kmix128-32k",
+  "eval_artifact_dir": "${TABGYM_ARTIFACT_ROOT}/t4-corpus-2000/validation-kmix-4-32/rendered",
+  "validation_reference_pool": "${TABGYM_ARTIFACT_ROOT}/reference-pools/validation-kmix-4-32-e5/pool.json",
+  "output_dir": "${TABGYM_ARTIFACT_ROOT}/scale-end-v1/runs/tables-256k-kmix128",
+  "resume": true,
+  "adapter": {
+    "r": 16,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "in_proj_qkv",
+      "in_proj_z",
+      "in_proj_a",
+      "in_proj_b",
+      "out_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "sft": {
+    "loss_mode": "all_answers",
+    "max_length": 35840,
+    "packing": false,
+    "runtime": {
+      "output_dir": "${TABGYM_ARTIFACT_ROOT}/scale-end-v1/runs/tables-256k-kmix128",
+      "seed": 20260907,
+      "per_device_train_batch_size": 1,
+      "per_device_eval_batch_size": 1,
+      "gradient_accumulation_steps": 1,
+      "learning_rate": 5e-05,
+      "max_steps": 256000,
+      "optim": "adamw_torch",
+      "lr_scheduler_type": "linear",
+      "warmup_ratio": 0.0,
+      "weight_decay": 0.0,
+      "max_grad_norm": 1.0,
+      "adam_beta1": 0.9,
+      "adam_beta2": 0.999,
+      "adam_epsilon": 1e-08,
+      "num_train_epochs": 1.0,
+      "logging_steps": 640,
+      "evaluation_ratio": 0.05,
+      "save_steps": 6400,
+      "eval_steps": 6400,
+      "save_total_limit": 2,
+      "eval_on_start": false,
+      "task_eval_on_start": true,
+      "load_best_model_at_end": false,
+      "bf16": true,
+      "gradient_checkpointing": true,
+      "report_to": [
+        "wandb"
+      ],
+      "dataset_num_proc": 8,
+      "use_liger_kernel": false,
+      "activation_offloading": false,
+      "metric_for_best_model": "eval_rating_elo",
+      "greater_is_better": true,
+      "task_eval_max_tables": null,
+      "task_eval_batch_size": 4,
+      "smoke": false,
+      "model_dtype": "bfloat16",
+      "attn_implementation": "sdpa",
+      "milestone_steps": []
+    },
+    "answer_weighting": "answer_mean"
+  },
+  "wandb": {
+    "project": "tabgym",
+    "entity": null,
+    "group": "scale-end-v1",
+    "tags": [
+      "scale-end-v1",
+      "256000-tables",
+      "1-epoch",
+      "schedule-end",
+      "kmix-4-128",
+      "budget-32k"
+    ],
+    "mode": "online",
+    "log_model": "end",
+    "run_name": "qwen35-9b-scale-end-256000-tables-1-epoch-kmix128"
+  }
+}

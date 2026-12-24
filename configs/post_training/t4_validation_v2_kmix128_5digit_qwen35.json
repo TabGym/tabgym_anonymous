@@ -1,0 +1,33 @@
+{
+  "split_manifest_path": "${TABGYM_ARTIFACT_ROOT}/t4-validation-v2/split.json",
+  "split": "validation",
+  "source_output_dir": "${TABGYM_ARTIFACT_ROOT}/t4-validation-v2/validation-v2-kmix-4-128/source",
+  "rendered_output_dir": "${TABGYM_ARTIFACT_ROOT}/t4-validation-v2/validation-v2-kmix-4-128-5digit-qwen35/rendered",
+  "t4_corpus_manifest": "${TABGYM_ARTIFACT_ROOT}/t4-validation-v2/manifest.json",
+  "sampling": {
+    "total_episodes": 1536,
+    "support_sizes": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "global_seed": 20261130,
+    "balance_classification_support": true,
+    "permute_features": true,
+    "permute_class_symbols": true
+  },
+  "rendering": {
+    "template_version": "tabgym-natural-v2",
+    "max_chars_per_cell": 400,
+    "missing_token": "<MISSING>",
+    "numeric_significant_digits": 5,
+    "max_prompt_tokens": 32768,
+    "budget_tokenizer_name": "Qwen/Qwen3.5-9B",
+    "budget_tokenizer_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "numeric_notation": "positional"
+  },
+  "shard_size": 10000
+}

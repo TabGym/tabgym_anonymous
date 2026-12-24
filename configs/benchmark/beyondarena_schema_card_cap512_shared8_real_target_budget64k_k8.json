@@ -1,0 +1,29 @@
+{
+  "split_manifest_path": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core/split.json",
+  "split": "evaluation",
+  "source_output_dir": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core-schema-card-cap512-shared8-real-target-budget64k/k8/source",
+  "rendered_output_dir": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core-schema-card-cap512-shared8-real-target-budget64k/k8/rendered",
+  "evaluation_sampling": {
+    "queries_per_class": 32,
+    "regression_queries_per_table": 128,
+    "support_size": 8,
+    "global_seed": 20260820,
+    "sampling_version": "disjoint-query-support-v2",
+    "shared_support_sets": 8
+  },
+  "rendering": {
+    "template_version": "tabgym-natural-v2",
+    "max_chars_per_cell": 400,
+    "missing_token": "<MISSING>",
+    "numeric_significant_digits": 10,
+    "max_prompt_tokens": 65536,
+    "budget_tokenizer_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "budget_tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "target_name_map_id": "target-names-f51ad9a7648c8ff73be1",
+    "table_card_manifest": "${TABGYM_ARTIFACT_ROOT}/table-cards/gemini-cap512/beyondarena/cards-real-target.json",
+    "table_card_manifest_id": "table-cards-62eabc5c12b8d23c228c",
+    "table_card_tokens": 512
+  },
+  "shard_size": 20000,
+  "t4_corpus_manifest": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core/manifest.json"
+}

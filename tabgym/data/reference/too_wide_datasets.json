@@ -1,0 +1,86 @@
+{
+  "rule": "median realized support < 4 at k=4 under the suite's 16,384-token render",
+  "source": "results/realized_support_by_dataset.csv",
+  "datasets": {
+    "beyondarena": [
+      "ba-anes_voting_2026",
+      "ba-clock_protein_toxicity",
+      "ba-cooking_time_1m",
+      "ba-delivery_eta_1m",
+      "ba-early_learning_predictors",
+      "ba-home_credit_default_risk",
+      "ba-home_credit_default_stability_1m",
+      "ba-homesite_quote_conversion",
+      "ba-ieee_fraud_detection",
+      "ba-labour_inspection_compliance",
+      "ba-maps_router_eta_1m",
+      "ba-mercedes_benz_greener_manufacturing",
+      "ba-pva_revenue_prediction_kddcup98",
+      "ba-qsar_tid_11",
+      "ba-santander_customer_satisfaction",
+      "ba-santander_customer_transaction_prediction",
+      "ba-santander_transaction_value",
+      "ba-sberbank_housing_market_forecasting"
+    ]
+  },
+  "full_k_rule": "every episode keeps all k support rows under the suite's 65,536-token render",
+  "full_k_source": "results/realized_support_by_dataset-budget64k.csv",
+  "full_k_at_budget64k": {
+    "beyondarena": {
+      "ba-anes_voting_2026": [
+        4,
+        8
+      ],
+      "ba-cooking_time_1m": [
+        4,
+        8
+      ],
+      "ba-delivery_eta_1m": [
+        4,
+        8
+      ],
+      "ba-early_learning_predictors": [
+        4
+      ],
+      "ba-home_credit_default_risk": [
+        4
+      ],
+      "ba-homesite_quote_conversion": [
+        4,
+        8,
+        16
+      ],
+      "ba-ieee_fraud_detection": [
+        4,
+        8
+      ],
+      "ba-labour_inspection_compliance": [
+        4,
+        8
+      ],
+      "ba-mercedes_benz_greener_manufacturing": [
+        4,
+        8,
+        16
+      ],
+      "ba-pva_revenue_prediction_kddcup98": [
+        4,
+        8
+      ],
+      "ba-santander_customer_satisfaction": [
+        4,
+        8
+      ],
+      "ba-santander_customer_transaction_prediction": [
+        4
+      ],
+      "ba-santander_transaction_value": [
+        4
+      ],
+      "ba-sberbank_housing_market_forecasting": [
+        4,
+        8
+      ]
+    }
+  }
+}

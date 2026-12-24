@@ -1,0 +1,26 @@
+{
+  "split_manifest_path": "${TABGYM_ARTIFACT_ROOT}/strable-core/k512-cls/split.json",
+  "split": "evaluation",
+  "source_output_dir": "${TABGYM_ARTIFACT_ROOT}/strable-core-shared2-real-target-v2-budget256k/k512-cls/source",
+  "rendered_output_dir": "${TABGYM_ARTIFACT_ROOT}/strable-core-shared2-real-target-v2-budget256k/k512-cls/rendered",
+  "evaluation_sampling": {
+    "queries_per_class": 32,
+    "regression_queries_per_table": 128,
+    "support_size": 512,
+    "global_seed": 20260820,
+    "sampling_version": "disjoint-query-support-v2",
+    "shared_support_sets": 2
+  },
+  "rendering": {
+    "template_version": "tabgym-natural-v2",
+    "max_chars_per_cell": 400,
+    "missing_token": "<MISSING>",
+    "numeric_significant_digits": 10,
+    "max_prompt_tokens": 262000,
+    "budget_tokenizer_name": "Qwen/Qwen3.5-9B",
+    "budget_tokenizer_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "target_name_map_id": "target-names-5063eda398fffb072329"
+  },
+  "shard_size": 20000,
+  "t4_corpus_manifest": "${TABGYM_ARTIFACT_ROOT}/strable-core/manifest.json"
+}

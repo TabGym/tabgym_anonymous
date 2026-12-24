@@ -1,0 +1,26 @@
+{
+  "split_manifest_path": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core/k32-full-cls-p02/split.json",
+  "split": "evaluation",
+  "source_output_dir": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core-shared4-real-target-budget256k-full/k32-p02/source",
+  "rendered_output_dir": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core-shared4-real-target-ctx128k-full/k32-p02/rendered",
+  "evaluation_sampling": {
+    "queries_per_class": 32,
+    "regression_queries_per_table": 128,
+    "support_size": 32,
+    "global_seed": 20260820,
+    "sampling_version": "disjoint-query-support-v2",
+    "shared_support_sets": 4
+  },
+  "rendering": {
+    "template_version": "tabgym-natural-v2",
+    "max_chars_per_cell": 400,
+    "missing_token": "<MISSING>",
+    "numeric_significant_digits": 10,
+    "max_prompt_tokens": 128000,
+    "budget_tokenizer_name": "Qwen/Qwen3.5-9B",
+    "budget_tokenizer_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "target_name_map_id": "target-names-f51ad9a7648c8ff73be1"
+  },
+  "shard_size": 20000,
+  "t4_corpus_manifest": "${TABGYM_ARTIFACT_ROOT}/beyondarena-core/manifest.json"
+}

@@ -1,0 +1,645 @@
+model,group,table_type,task,shots,elo
+TG-Qwen-27B,Tabular language model,semantic,classification,0,1130
+TG-Qwen-27B,Tabular language model,semantic,classification,4,1213
+TG-Qwen-27B,Tabular language model,semantic,classification,8,1273
+TG-Qwen-27B,Tabular language model,semantic,classification,16,1371
+TG-Qwen-27B,Tabular language model,semantic,classification,32,1470
+TG-Qwen-27B,Tabular language model,semantic,classification,64,1559
+TG-Qwen-27B,Tabular language model,semantic,classification,128,1633
+TG-Qwen-27B,Tabular language model,semantic,classification,256,1739
+TG-Qwen-27B,Tabular language model,semantic,regression,4,835
+TG-Qwen-27B,Tabular language model,semantic,regression,8,1038
+TG-Qwen-27B,Tabular language model,semantic,regression,16,1217
+TG-Qwen-27B,Tabular language model,semantic,regression,32,1425
+TG-Qwen-27B,Tabular language model,semantic,regression,64,1610
+TG-Qwen-27B,Tabular language model,semantic,regression,128,1735
+TG-Qwen-27B,Tabular language model,semantic,regression,256,1833
+TG-Qwen-27B,Tabular language model,numeric,classification,0,729
+TG-Qwen-27B,Tabular language model,numeric,classification,4,835
+TG-Qwen-27B,Tabular language model,numeric,classification,8,934
+TG-Qwen-27B,Tabular language model,numeric,classification,16,1067
+TG-Qwen-27B,Tabular language model,numeric,classification,32,1124
+TG-Qwen-27B,Tabular language model,numeric,classification,64,1255
+TG-Qwen-27B,Tabular language model,numeric,classification,128,1290
+TG-Qwen-27B,Tabular language model,numeric,classification,256,1283
+TG-Qwen-27B,Tabular language model,numeric,regression,4,632
+TG-Qwen-27B,Tabular language model,numeric,regression,8,827
+TG-Qwen-27B,Tabular language model,numeric,regression,16,1005
+TG-Qwen-27B,Tabular language model,numeric,regression,32,1159
+TG-Qwen-27B,Tabular language model,numeric,regression,64,1265
+TG-Qwen-27B,Tabular language model,numeric,regression,128,1303
+TG-Qwen-27B,Tabular language model,numeric,regression,256,1340
+Base-Qwen-27B,Tabular language model,semantic,classification,0,828
+Base-Qwen-27B,Tabular language model,semantic,classification,4,915
+Base-Qwen-27B,Tabular language model,semantic,classification,8,962
+Base-Qwen-27B,Tabular language model,semantic,classification,16,996
+Base-Qwen-27B,Tabular language model,semantic,classification,32,1081
+Base-Qwen-27B,Tabular language model,semantic,classification,64,1175
+Base-Qwen-27B,Tabular language model,semantic,classification,128,1248
+Base-Qwen-27B,Tabular language model,semantic,classification,256,1321
+Base-Qwen-27B,Tabular language model,semantic,regression,4,554
+Base-Qwen-27B,Tabular language model,semantic,regression,8,770
+Base-Qwen-27B,Tabular language model,semantic,regression,16,954
+Base-Qwen-27B,Tabular language model,semantic,regression,32,1116
+Base-Qwen-27B,Tabular language model,semantic,regression,64,1252
+Base-Qwen-27B,Tabular language model,semantic,regression,128,1377
+Base-Qwen-27B,Tabular language model,semantic,regression,256,1465
+Base-Qwen-27B,Tabular language model,numeric,classification,0,656
+Base-Qwen-27B,Tabular language model,numeric,classification,4,748
+Base-Qwen-27B,Tabular language model,numeric,classification,8,836
+Base-Qwen-27B,Tabular language model,numeric,classification,16,872
+Base-Qwen-27B,Tabular language model,numeric,classification,32,952
+Base-Qwen-27B,Tabular language model,numeric,classification,64,1018
+Base-Qwen-27B,Tabular language model,numeric,classification,128,1035
+Base-Qwen-27B,Tabular language model,numeric,classification,256,1073
+Base-Qwen-27B,Tabular language model,numeric,regression,4,385
+Base-Qwen-27B,Tabular language model,numeric,regression,8,536
+Base-Qwen-27B,Tabular language model,numeric,regression,16,733
+Base-Qwen-27B,Tabular language model,numeric,regression,32,882
+Base-Qwen-27B,Tabular language model,numeric,regression,64,993
+Base-Qwen-27B,Tabular language model,numeric,regression,128,1057
+Base-Qwen-27B,Tabular language model,numeric,regression,256,1069
+TG-Llama-8B,Tabular language model,semantic,classification,0,872
+TG-Llama-8B,Tabular language model,semantic,classification,4,1003
+TG-Llama-8B,Tabular language model,semantic,classification,8,1054
+TG-Llama-8B,Tabular language model,semantic,classification,16,1144
+TG-Llama-8B,Tabular language model,semantic,classification,32,1262
+TG-Llama-8B,Tabular language model,semantic,classification,64,1340
+TG-Llama-8B,Tabular language model,semantic,classification,128,1387
+TG-Llama-8B,Tabular language model,semantic,classification,256,1404
+TG-Llama-8B,Tabular language model,semantic,regression,4,580
+TG-Llama-8B,Tabular language model,semantic,regression,8,805
+TG-Llama-8B,Tabular language model,semantic,regression,16,1013
+TG-Llama-8B,Tabular language model,semantic,regression,32,1239
+TG-Llama-8B,Tabular language model,semantic,regression,64,1439
+TG-Llama-8B,Tabular language model,semantic,regression,128,1559
+TG-Llama-8B,Tabular language model,numeric,classification,0,641
+TG-Llama-8B,Tabular language model,numeric,classification,4,775
+TG-Llama-8B,Tabular language model,numeric,classification,8,812
+TG-Llama-8B,Tabular language model,numeric,classification,16,893
+TG-Llama-8B,Tabular language model,numeric,classification,32,983
+TG-Llama-8B,Tabular language model,numeric,classification,64,1062
+TG-Llama-8B,Tabular language model,numeric,classification,128,1104
+TG-Llama-8B,Tabular language model,numeric,classification,256,1049
+TG-Llama-8B,Tabular language model,numeric,regression,4,556
+TG-Llama-8B,Tabular language model,numeric,regression,8,712
+TG-Llama-8B,Tabular language model,numeric,regression,16,878
+TG-Llama-8B,Tabular language model,numeric,regression,32,1004
+TG-Llama-8B,Tabular language model,numeric,regression,64,1081
+TG-Llama-8B,Tabular language model,numeric,regression,128,1138
+TG-OLMo-32B,Tabular language model,semantic,classification,0,892
+TG-OLMo-32B,Tabular language model,semantic,classification,4,1016
+TG-OLMo-32B,Tabular language model,semantic,classification,8,1092
+TG-OLMo-32B,Tabular language model,semantic,classification,16,1163
+TG-OLMo-32B,Tabular language model,semantic,classification,32,1268
+TG-OLMo-32B,Tabular language model,semantic,classification,64,1363
+TG-OLMo-32B,Tabular language model,semantic,classification,128,1428
+TG-OLMo-32B,Tabular language model,semantic,classification,256,1400
+TG-OLMo-7B,Tabular language model,semantic,regression,4,605
+TG-OLMo-7B,Tabular language model,semantic,regression,8,789
+TG-OLMo-7B,Tabular language model,semantic,regression,16,961
+TG-OLMo-7B,Tabular language model,semantic,regression,32,1114
+TG-OLMo-7B,Tabular language model,semantic,regression,64,1248
+TG-OLMo-7B,Tabular language model,semantic,regression,128,1312
+TG-OLMo-32B,Tabular language model,numeric,classification,0,662
+TG-OLMo-32B,Tabular language model,numeric,classification,4,769
+TG-OLMo-32B,Tabular language model,numeric,classification,8,834
+TG-OLMo-32B,Tabular language model,numeric,classification,16,930
+TG-OLMo-32B,Tabular language model,numeric,classification,32,1012
+TG-OLMo-32B,Tabular language model,numeric,classification,64,1077
+TG-OLMo-32B,Tabular language model,numeric,classification,128,1066
+TG-OLMo-32B,Tabular language model,numeric,classification,256,1005
+TG-OLMo-7B,Tabular language model,numeric,regression,4,520
+TG-OLMo-7B,Tabular language model,numeric,regression,8,697
+TG-OLMo-7B,Tabular language model,numeric,regression,16,817
+TG-OLMo-7B,Tabular language model,numeric,regression,32,918
+TG-OLMo-7B,Tabular language model,numeric,regression,64,961
+TG-OLMo-7B,Tabular language model,numeric,regression,128,998
+TG-Gemma-12B,Tabular language model,semantic,classification,0,943
+TG-Gemma-12B,Tabular language model,semantic,classification,4,1039
+TG-Gemma-12B,Tabular language model,semantic,classification,8,1100
+TG-Gemma-12B,Tabular language model,semantic,classification,16,1183
+TG-Gemma-12B,Tabular language model,semantic,classification,32,1268
+TG-Gemma-12B,Tabular language model,semantic,classification,64,1370
+TG-Gemma-12B,Tabular language model,semantic,classification,128,1433
+TG-Gemma-12B,Tabular language model,numeric,classification,0,694
+TG-Gemma-12B,Tabular language model,numeric,classification,4,767
+TG-Gemma-12B,Tabular language model,numeric,classification,8,853
+TG-Gemma-12B,Tabular language model,numeric,classification,16,921
+TG-Gemma-12B,Tabular language model,numeric,classification,32,997
+TG-Gemma-12B,Tabular language model,numeric,classification,64,1079
+TG-Gemma-12B,Tabular language model,numeric,classification,128,1092
+TabuLa-8B,Tabular language model,semantic,classification,4,1012
+TabuLa-8B,Tabular language model,semantic,classification,8,1057
+TabuLa-8B,Tabular language model,semantic,classification,16,1057
+TabuLa-8B,Tabular language model,semantic,classification,32,990
+TabuLa-8B,Tabular language model,numeric,classification,4,737
+TabuLa-8B,Tabular language model,numeric,classification,8,749
+TabuLa-8B,Tabular language model,numeric,classification,16,738
+TabuLa-8B,Tabular language model,numeric,classification,32,740
+TabSieve-8B,Tabular language model,semantic,classification,4,652
+TabSieve-8B,Tabular language model,semantic,classification,8,680
+TabSieve-8B,Tabular language model,semantic,classification,16,736
+TabSieve-8B,Tabular language model,semantic,classification,32,726
+TabSieve-8B,Tabular language model,semantic,regression,4,449
+TabSieve-8B,Tabular language model,semantic,regression,8,541
+TabSieve-8B,Tabular language model,semantic,regression,16,607
+TabSieve-8B,Tabular language model,semantic,regression,32,654
+TabSieve-8B,Tabular language model,numeric,classification,4,503
+TabSieve-8B,Tabular language model,numeric,classification,8,557
+TabSieve-8B,Tabular language model,numeric,classification,16,549
+TabSieve-8B,Tabular language model,numeric,classification,32,566
+TabSieve-8B,Tabular language model,numeric,regression,4,400
+TabSieve-8B,Tabular language model,numeric,regression,8,420
+TabSieve-8B,Tabular language model,numeric,regression,16,457
+TabSieve-8B,Tabular language model,numeric,regression,32,479
+TabXLLM-8B,Tabular language model,semantic,classification,0,730
+TabXLLM-8B,Tabular language model,semantic,classification,4,761
+TabXLLM-8B,Tabular language model,semantic,regression,4,669
+TabXLLM-8B,Tabular language model,semantic,regression,8,758
+TabXLLM-8B,Tabular language model,numeric,classification,0,589
+TabXLLM-8B,Tabular language model,numeric,classification,4,631
+TabXLLM-8B,Tabular language model,numeric,regression,4,591
+TabXLLM-8B,Tabular language model,numeric,regression,8,668
+Kumo TLP,Tabular language model,semantic,classification,4,823
+Kumo TLP,Tabular language model,semantic,classification,8,837
+Kumo TLP,Tabular language model,semantic,classification,16,888
+Kumo TLP,Tabular language model,semantic,classification,32,966
+Kumo TLP,Tabular language model,semantic,classification,64,1053
+Kumo TLP,Tabular language model,semantic,classification,128,1136
+Kumo TLP,Tabular language model,semantic,classification,256,1203
+Kumo TLP,Tabular language model,numeric,classification,4,703
+Kumo TLP,Tabular language model,numeric,classification,8,811
+Kumo TLP,Tabular language model,numeric,classification,16,952
+Kumo TLP,Tabular language model,numeric,classification,32,1084
+Kumo TLP,Tabular language model,numeric,classification,64,1222
+Kumo TLP,Tabular language model,numeric,classification,128,1281
+Kumo TLP,Tabular language model,numeric,classification,256,1351
+Kumo Tabular,Tabular baseline,semantic,classification,4,766
+Kumo Tabular,Tabular baseline,semantic,classification,8,803
+Kumo Tabular,Tabular baseline,semantic,classification,16,878
+Kumo Tabular,Tabular baseline,semantic,classification,32,1000
+Kumo Tabular,Tabular baseline,semantic,classification,64,1153
+Kumo Tabular,Tabular baseline,semantic,classification,128,1329
+Kumo Tabular,Tabular baseline,semantic,classification,256,1466
+Kumo Tabular,Tabular baseline,semantic,regression,4,562
+Kumo Tabular,Tabular baseline,semantic,regression,8,719
+Kumo Tabular,Tabular baseline,semantic,regression,16,888
+Kumo Tabular,Tabular baseline,semantic,regression,32,1059
+Kumo Tabular,Tabular baseline,semantic,regression,64,1256
+Kumo Tabular,Tabular baseline,semantic,regression,128,1442
+Kumo Tabular,Tabular baseline,semantic,regression,256,1606
+Kumo Tabular,Tabular baseline,numeric,classification,4,691
+Kumo Tabular,Tabular baseline,numeric,classification,8,787
+Kumo Tabular,Tabular baseline,numeric,classification,16,924
+Kumo Tabular,Tabular baseline,numeric,classification,32,1072
+Kumo Tabular,Tabular baseline,numeric,classification,64,1229
+Kumo Tabular,Tabular baseline,numeric,classification,128,1326
+Kumo Tabular,Tabular baseline,numeric,classification,256,1375
+Kumo Tabular,Tabular baseline,numeric,regression,4,536
+Kumo Tabular,Tabular baseline,numeric,regression,8,688
+Kumo Tabular,Tabular baseline,numeric,regression,16,948
+Kumo Tabular,Tabular baseline,numeric,regression,32,1115
+Kumo Tabular,Tabular baseline,numeric,regression,64,1268
+Kumo Tabular,Tabular baseline,numeric,regression,128,1372
+Kumo Tabular,Tabular baseline,numeric,regression,256,1369
+TabPFN v3.5,Tabular baseline,semantic,classification,4,766
+TabPFN v3.5,Tabular baseline,semantic,classification,8,831
+TabPFN v3.5,Tabular baseline,semantic,classification,16,903
+TabPFN v3.5,Tabular baseline,semantic,classification,32,1005
+TabPFN v3.5,Tabular baseline,semantic,classification,64,1188
+TabPFN v3.5,Tabular baseline,semantic,classification,128,1361
+TabPFN v3.5,Tabular baseline,semantic,classification,256,1519
+TabPFN v3.5,Tabular baseline,semantic,regression,4,426
+TabPFN v3.5,Tabular baseline,semantic,regression,8,649
+TabPFN v3.5,Tabular baseline,semantic,regression,16,856
+TabPFN v3.5,Tabular baseline,semantic,regression,32,1046
+TabPFN v3.5,Tabular baseline,semantic,regression,64,1277
+TabPFN v3.5,Tabular baseline,semantic,regression,128,1470
+TabPFN v3.5,Tabular baseline,semantic,regression,256,1643
+TabPFN v3.5,Tabular baseline,numeric,classification,4,669
+TabPFN v3.5,Tabular baseline,numeric,classification,8,765
+TabPFN v3.5,Tabular baseline,numeric,classification,16,915
+TabPFN v3.5,Tabular baseline,numeric,classification,32,1076
+TabPFN v3.5,Tabular baseline,numeric,classification,64,1224
+TabPFN v3.5,Tabular baseline,numeric,classification,128,1311
+TabPFN v3.5,Tabular baseline,numeric,classification,256,1383
+TabPFN v3.5,Tabular baseline,numeric,regression,4,533
+TabPFN v3.5,Tabular baseline,numeric,regression,8,734
+TabPFN v3.5,Tabular baseline,numeric,regression,16,961
+TabPFN v3.5,Tabular baseline,numeric,regression,32,1167
+TabPFN v3.5,Tabular baseline,numeric,regression,64,1285
+TabPFN v3.5,Tabular baseline,numeric,regression,128,1366
+TabPFN v3.5,Tabular baseline,numeric,regression,256,1425
+Causilo 1.5,Tabular baseline,semantic,classification,4,749
+Causilo 1.5,Tabular baseline,semantic,classification,8,819
+Causilo 1.5,Tabular baseline,semantic,classification,16,902
+Causilo 1.5,Tabular baseline,semantic,classification,32,1034
+Causilo 1.5,Tabular baseline,semantic,classification,64,1204
+Causilo 1.5,Tabular baseline,semantic,classification,128,1380
+Causilo 1.5,Tabular baseline,semantic,classification,256,1523
+Causilo 1.5,Tabular baseline,semantic,regression,4,607
+Causilo 1.5,Tabular baseline,semantic,regression,8,761
+Causilo 1.5,Tabular baseline,semantic,regression,16,912
+Causilo 1.5,Tabular baseline,semantic,regression,32,1102
+Causilo 1.5,Tabular baseline,semantic,regression,64,1325
+Causilo 1.5,Tabular baseline,semantic,regression,128,1521
+Causilo 1.5,Tabular baseline,semantic,regression,256,1697
+Causilo 1.5,Tabular baseline,numeric,classification,4,697
+Causilo 1.5,Tabular baseline,numeric,classification,8,792
+Causilo 1.5,Tabular baseline,numeric,classification,16,939
+Causilo 1.5,Tabular baseline,numeric,classification,32,1084
+Causilo 1.5,Tabular baseline,numeric,classification,64,1246
+Causilo 1.5,Tabular baseline,numeric,classification,128,1368
+Causilo 1.5,Tabular baseline,numeric,classification,256,1381
+Causilo 1.5,Tabular baseline,numeric,regression,4,593
+Causilo 1.5,Tabular baseline,numeric,regression,8,780
+Causilo 1.5,Tabular baseline,numeric,regression,16,996
+Causilo 1.5,Tabular baseline,numeric,regression,32,1183
+Causilo 1.5,Tabular baseline,numeric,regression,64,1302
+Causilo 1.5,Tabular baseline,numeric,regression,128,1393
+Causilo 1.5,Tabular baseline,numeric,regression,256,1447
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,4,800
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,8,859
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,16,949
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,32,1077
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,64,1245
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,128,1411
+Causilo 1.5 (TILE),Tabular baseline,semantic,classification,256,1581
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,4,609
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,8,793
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,16,973
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,32,1191
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,64,1415
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,128,1621
+Causilo 1.5 (TILE),Tabular baseline,semantic,regression,256,1796
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,4,781
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,8,853
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,16,926
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,32,1068
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,64,1305
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,128,1474
+Causilo 1.5 (CASE),Tabular baseline,semantic,classification,256,1603
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,4,605
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,8,749
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,16,889
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,32,1140
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,64,1410
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,128,1641
+Causilo 1.5 (CASE),Tabular baseline,semantic,regression,256,1781
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,4,775
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,8,850
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,16,951
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,32,1082
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,64,1237
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,128,1390
+TabPFN v3.5 (TILE),Tabular baseline,semantic,classification,256,1550
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,4,340
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,8,665
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,16,938
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,32,1173
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,64,1392
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,128,1598
+TabPFN v3.5 (TILE),Tabular baseline,semantic,regression,256,1773
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,4,770
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,8,842
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,16,936
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,32,1064
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,64,1268
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,128,1455
+TabPFN v3.5 (CASE),Tabular baseline,semantic,classification,256,1609
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,4,407
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,8,667
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,16,887
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,32,1125
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,64,1394
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,128,1602
+TabPFN v3.5 (CASE),Tabular baseline,semantic,regression,256,1744
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,4,812
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,8,845
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,16,920
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,32,1057
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,64,1226
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,128,1381
+Kumo Tabular (TILE),Tabular baseline,semantic,classification,256,1554
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,4,600
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,8,755
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,16,954
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,32,1156
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,64,1368
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,128,1559
+Kumo Tabular (TILE),Tabular baseline,semantic,regression,256,1732
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,4,784
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,8,837
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,16,927
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,32,1061
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,64,1257
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,128,1450
+Kumo Tabular (CASE),Tabular baseline,semantic,classification,256,1589
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,4,581
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,8,740
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,16,932
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,32,1129
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,64,1365
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,128,1573
+Kumo Tabular (CASE),Tabular baseline,semantic,regression,256,1714
+TabICLv2 (TILE),Tabular baseline,semantic,classification,4,795
+TabICLv2 (TILE),Tabular baseline,semantic,classification,8,824
+TabICLv2 (TILE),Tabular baseline,semantic,classification,16,896
+TabICLv2 (TILE),Tabular baseline,semantic,classification,32,938
+TabICLv2 (TILE),Tabular baseline,semantic,classification,64,1050
+TabICLv2 (TILE),Tabular baseline,semantic,classification,128,1272
+TabICLv2 (TILE),Tabular baseline,semantic,classification,256,1496
+TabICLv2 (TILE),Tabular baseline,semantic,regression,4,567
+TabICLv2 (TILE),Tabular baseline,semantic,regression,8,744
+TabICLv2 (TILE),Tabular baseline,semantic,regression,16,867
+TabICLv2 (TILE),Tabular baseline,semantic,regression,32,996
+TabICLv2 (TILE),Tabular baseline,semantic,regression,64,1211
+TabICLv2 (TILE),Tabular baseline,semantic,regression,128,1507
+TabICLv2 (TILE),Tabular baseline,semantic,regression,256,1726
+TabICLv2 (CASE),Tabular baseline,semantic,classification,4,761
+TabICLv2 (CASE),Tabular baseline,semantic,classification,8,792
+TabICLv2 (CASE),Tabular baseline,semantic,classification,16,862
+TabICLv2 (CASE),Tabular baseline,semantic,classification,32,941
+TabICLv2 (CASE),Tabular baseline,semantic,classification,64,1097
+TabICLv2 (CASE),Tabular baseline,semantic,classification,128,1340
+TabICLv2 (CASE),Tabular baseline,semantic,classification,256,1529
+TabICLv2 (CASE),Tabular baseline,semantic,regression,4,547
+TabICLv2 (CASE),Tabular baseline,semantic,regression,8,699
+TabICLv2 (CASE),Tabular baseline,semantic,regression,16,829
+TabICLv2 (CASE),Tabular baseline,semantic,regression,32,941
+TabICLv2 (CASE),Tabular baseline,semantic,regression,64,1161
+TabICLv2 (CASE),Tabular baseline,semantic,regression,128,1488
+TabICLv2 (CASE),Tabular baseline,semantic,regression,256,1683
+TabICLv2,Tabular baseline,semantic,classification,4,734
+TabICLv2,Tabular baseline,semantic,classification,8,773
+TabICLv2,Tabular baseline,semantic,classification,16,812
+TabICLv2,Tabular baseline,semantic,classification,32,880
+TabICLv2,Tabular baseline,semantic,classification,64,1016
+TabICLv2,Tabular baseline,semantic,classification,128,1230
+TabICLv2,Tabular baseline,semantic,classification,256,1412
+TabICLv2,Tabular baseline,semantic,regression,4,515
+TabICLv2,Tabular baseline,semantic,regression,8,643
+TabICLv2,Tabular baseline,semantic,regression,16,732
+TabICLv2,Tabular baseline,semantic,regression,32,822
+TabICLv2,Tabular baseline,semantic,regression,64,1049
+TabICLv2,Tabular baseline,semantic,regression,128,1353
+TabICLv2,Tabular baseline,semantic,regression,256,1547
+TabICLv2,Tabular baseline,numeric,classification,4,676
+TabICLv2,Tabular baseline,numeric,classification,8,775
+TabICLv2,Tabular baseline,numeric,classification,16,889
+TabICLv2,Tabular baseline,numeric,classification,32,997
+TabICLv2,Tabular baseline,numeric,classification,64,1153
+TabICLv2,Tabular baseline,numeric,classification,128,1287
+TabICLv2,Tabular baseline,numeric,classification,256,1332
+TabICLv2,Tabular baseline,numeric,regression,4,494
+TabICLv2,Tabular baseline,numeric,regression,8,644
+TabICLv2,Tabular baseline,numeric,regression,16,799
+TabICLv2,Tabular baseline,numeric,regression,32,998
+TabICLv2,Tabular baseline,numeric,regression,64,1179
+TabICLv2,Tabular baseline,numeric,regression,128,1317
+TabICLv2,Tabular baseline,numeric,regression,256,1372
+ConTextTab,Tabular baseline,semantic,classification,4,588
+ConTextTab,Tabular baseline,semantic,classification,8,733
+ConTextTab,Tabular baseline,semantic,classification,16,886
+ConTextTab,Tabular baseline,semantic,classification,32,1026
+ConTextTab,Tabular baseline,semantic,classification,64,1185
+ConTextTab,Tabular baseline,semantic,classification,128,1315
+ConTextTab,Tabular baseline,semantic,classification,256,1425
+ConTextTab,Tabular baseline,semantic,regression,4,557
+ConTextTab,Tabular baseline,semantic,regression,8,753
+ConTextTab,Tabular baseline,semantic,regression,16,965
+ConTextTab,Tabular baseline,semantic,regression,32,1146
+ConTextTab,Tabular baseline,semantic,regression,64,1331
+ConTextTab,Tabular baseline,semantic,regression,128,1498
+ConTextTab,Tabular baseline,semantic,regression,256,1638
+ConTextTab,Tabular baseline,numeric,classification,4,557
+ConTextTab,Tabular baseline,numeric,classification,8,670
+ConTextTab,Tabular baseline,numeric,classification,16,826
+ConTextTab,Tabular baseline,numeric,classification,32,985
+ConTextTab,Tabular baseline,numeric,classification,64,1178
+ConTextTab,Tabular baseline,numeric,classification,128,1266
+ConTextTab,Tabular baseline,numeric,classification,256,1302
+ConTextTab,Tabular baseline,numeric,regression,4,545
+ConTextTab,Tabular baseline,numeric,regression,8,768
+ConTextTab,Tabular baseline,numeric,regression,16,945
+ConTextTab,Tabular baseline,numeric,regression,32,1150
+ConTextTab,Tabular baseline,numeric,regression,64,1273
+ConTextTab,Tabular baseline,numeric,regression,128,1355
+ConTextTab,Tabular baseline,numeric,regression,256,1379
+CatBoost,Tabular baseline,semantic,classification,4,728
+CatBoost,Tabular baseline,semantic,classification,8,793
+CatBoost,Tabular baseline,semantic,classification,16,822
+CatBoost,Tabular baseline,semantic,classification,32,923
+CatBoost,Tabular baseline,semantic,classification,64,1062
+CatBoost,Tabular baseline,semantic,classification,128,1211
+CatBoost,Tabular baseline,semantic,classification,256,1309
+CatBoost,Tabular baseline,semantic,regression,4,585
+CatBoost,Tabular baseline,semantic,regression,8,722
+CatBoost,Tabular baseline,semantic,regression,16,838
+CatBoost,Tabular baseline,semantic,regression,32,968
+CatBoost,Tabular baseline,semantic,regression,64,1140
+CatBoost,Tabular baseline,semantic,regression,128,1307
+CatBoost,Tabular baseline,semantic,regression,256,1473
+CatBoost,Tabular baseline,numeric,classification,4,642
+CatBoost,Tabular baseline,numeric,classification,8,725
+CatBoost,Tabular baseline,numeric,classification,16,844
+CatBoost,Tabular baseline,numeric,classification,32,1000
+CatBoost,Tabular baseline,numeric,classification,64,1145
+CatBoost,Tabular baseline,numeric,classification,128,1208
+CatBoost,Tabular baseline,numeric,classification,256,1299
+CatBoost,Tabular baseline,numeric,regression,4,578
+CatBoost,Tabular baseline,numeric,regression,8,743
+CatBoost,Tabular baseline,numeric,regression,16,896
+CatBoost,Tabular baseline,numeric,regression,32,1060
+CatBoost,Tabular baseline,numeric,regression,64,1174
+CatBoost,Tabular baseline,numeric,regression,128,1258
+CatBoost,Tabular baseline,numeric,regression,256,1316
+XGBoost,Tabular baseline,semantic,classification,4,688
+XGBoost,Tabular baseline,semantic,classification,8,714
+XGBoost,Tabular baseline,semantic,classification,16,782
+XGBoost,Tabular baseline,semantic,classification,32,890
+XGBoost,Tabular baseline,semantic,classification,64,1028
+XGBoost,Tabular baseline,semantic,classification,128,1172
+XGBoost,Tabular baseline,semantic,classification,256,1304
+XGBoost,Tabular baseline,semantic,regression,4,577
+XGBoost,Tabular baseline,semantic,regression,8,680
+XGBoost,Tabular baseline,semantic,regression,16,781
+XGBoost,Tabular baseline,semantic,regression,32,891
+XGBoost,Tabular baseline,semantic,regression,64,1047
+XGBoost,Tabular baseline,semantic,regression,128,1197
+XGBoost,Tabular baseline,semantic,regression,256,1378
+XGBoost,Tabular baseline,numeric,classification,4,542
+XGBoost,Tabular baseline,numeric,classification,8,666
+XGBoost,Tabular baseline,numeric,classification,16,835
+XGBoost,Tabular baseline,numeric,classification,32,1005
+XGBoost,Tabular baseline,numeric,classification,64,1149
+XGBoost,Tabular baseline,numeric,classification,128,1247
+XGBoost,Tabular baseline,numeric,classification,256,1278
+XGBoost,Tabular baseline,numeric,regression,4,530
+XGBoost,Tabular baseline,numeric,regression,8,669
+XGBoost,Tabular baseline,numeric,regression,16,818
+XGBoost,Tabular baseline,numeric,regression,32,976
+XGBoost,Tabular baseline,numeric,regression,64,1133
+XGBoost,Tabular baseline,numeric,regression,128,1194
+XGBoost,Tabular baseline,numeric,regression,256,1229
+LightGBM,Tabular baseline,semantic,classification,4,713
+LightGBM,Tabular baseline,semantic,classification,8,682
+LightGBM,Tabular baseline,semantic,classification,16,797
+LightGBM,Tabular baseline,semantic,classification,32,905
+LightGBM,Tabular baseline,semantic,classification,64,1039
+LightGBM,Tabular baseline,semantic,classification,128,1166
+LightGBM,Tabular baseline,semantic,classification,256,1282
+LightGBM,Tabular baseline,semantic,regression,4,589
+LightGBM,Tabular baseline,semantic,regression,8,701
+LightGBM,Tabular baseline,semantic,regression,16,795
+LightGBM,Tabular baseline,semantic,regression,32,910
+LightGBM,Tabular baseline,semantic,regression,64,1070
+LightGBM,Tabular baseline,semantic,regression,128,1213
+LightGBM,Tabular baseline,semantic,regression,256,1378
+LightGBM,Tabular baseline,numeric,classification,4,564
+LightGBM,Tabular baseline,numeric,classification,8,653
+LightGBM,Tabular baseline,numeric,classification,16,850
+LightGBM,Tabular baseline,numeric,classification,32,997
+LightGBM,Tabular baseline,numeric,classification,64,1118
+LightGBM,Tabular baseline,numeric,classification,128,1173
+LightGBM,Tabular baseline,numeric,classification,256,1229
+LightGBM,Tabular baseline,numeric,regression,4,528
+LightGBM,Tabular baseline,numeric,regression,8,684
+LightGBM,Tabular baseline,numeric,regression,16,796
+LightGBM,Tabular baseline,numeric,regression,32,1002
+LightGBM,Tabular baseline,numeric,regression,64,1125
+LightGBM,Tabular baseline,numeric,regression,128,1208
+LightGBM,Tabular baseline,numeric,regression,256,1271
+RealMLP,Tabular baseline,semantic,classification,4,519
+RealMLP,Tabular baseline,semantic,classification,8,582
+RealMLP,Tabular baseline,semantic,classification,16,570
+RealMLP,Tabular baseline,semantic,classification,32,609
+RealMLP,Tabular baseline,semantic,classification,64,680
+RealMLP,Tabular baseline,semantic,classification,128,748
+RealMLP,Tabular baseline,semantic,classification,256,848
+RealMLP,Tabular baseline,semantic,regression,4,467
+RealMLP,Tabular baseline,semantic,regression,8,378
+RealMLP,Tabular baseline,semantic,regression,16,432
+RealMLP,Tabular baseline,semantic,regression,32,614
+RealMLP,Tabular baseline,semantic,regression,64,904
+RealMLP,Tabular baseline,semantic,regression,128,1086
+RealMLP,Tabular baseline,semantic,regression,256,1240
+RealMLP,Tabular baseline,numeric,classification,4,514
+RealMLP,Tabular baseline,numeric,classification,8,621
+RealMLP,Tabular baseline,numeric,classification,16,641
+RealMLP,Tabular baseline,numeric,classification,32,698
+RealMLP,Tabular baseline,numeric,classification,64,779
+RealMLP,Tabular baseline,numeric,classification,128,828
+RealMLP,Tabular baseline,numeric,classification,256,979
+RealMLP,Tabular baseline,numeric,regression,4,516
+RealMLP,Tabular baseline,numeric,regression,8,515
+RealMLP,Tabular baseline,numeric,regression,16,587
+RealMLP,Tabular baseline,numeric,regression,32,761
+RealMLP,Tabular baseline,numeric,regression,64,954
+RealMLP,Tabular baseline,numeric,regression,128,1095
+RealMLP,Tabular baseline,numeric,regression,256,1212
+Jeff-1.1-Qwen-4B,Tabular decision model,semantic,classification,4,946
+Jeff-1.1-Qwen-4B,Tabular decision model,semantic,classification,8,974
+Jeff-1.1-Qwen-4B,Tabular decision model,semantic,classification,16,990
+Jeff-1.1-Qwen-4B,Tabular decision model,semantic,classification,32,1039
+Jeff-1.1-Qwen-4B,Tabular decision model,numeric,classification,4,717
+Jeff-1.1-Qwen-4B,Tabular decision model,numeric,classification,8,740
+Jeff-1.1-Qwen-4B,Tabular decision model,numeric,classification,16,787
+Jeff-1.1-Qwen-4B,Tabular decision model,numeric,classification,32,809
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,semantic,classification,4,810
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,semantic,classification,8,869
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,semantic,classification,16,937
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,semantic,classification,32,1022
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,numeric,classification,4,579
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,numeric,classification,8,668
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,numeric,classification,16,754
+"Jeff-1.1-Qwen-4B, post-trained",Tabular decision model,numeric,classification,32,831
+Jev 1.13,Tabular decision model,semantic,classification,4,908
+Jev 1.13,Tabular decision model,semantic,classification,8,969
+Jev 1.13,Tabular decision model,semantic,classification,16,1008
+Jev 1.13,Tabular decision model,semantic,classification,32,1044
+Jev 1.13,Tabular decision model,numeric,classification,4,684
+Jev 1.13,Tabular decision model,numeric,classification,8,783
+Jev 1.13,Tabular decision model,numeric,classification,16,834
+Jev 1.13,Tabular decision model,numeric,classification,32,894
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,4,1251
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,8,1291
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,16,1393
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,32,1400
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,64,1451
+Gemini 3.8 Flash,Frontier LLM,semantic,classification,128,1419
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,4,1095
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,8,1255
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,16,1442
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,32,1551
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,64,1639
+Gemini 3.8 Flash,Frontier LLM,semantic,regression,128,1723
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,4,956
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,8,1017
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,16,1051
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,32,1075
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,64,1084
+Gemini 3.8 Flash,Frontier LLM,numeric,classification,128,1113
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,4,813
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,8,877
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,16,990
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,32,1054
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,64,1068
+Gemini 3.8 Flash,Frontier LLM,numeric,regression,128,1098
+"TabPFN v3.5, full split",Full training split,semantic,classification,4,1690
+"TabPFN v3.5, full split",Full training split,semantic,classification,8,1699
+"TabPFN v3.5, full split",Full training split,semantic,classification,16,1699
+"TabPFN v3.5, full split",Full training split,semantic,classification,32,1699
+"TabPFN v3.5, full split",Full training split,semantic,classification,64,1699
+"TabPFN v3.5, full split",Full training split,semantic,classification,128,1699
+"TabPFN v3.5, full split",Full training split,semantic,classification,256,1702
+"TabPFN v3.5, full split",Full training split,semantic,regression,4,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,8,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,16,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,32,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,64,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,128,1951
+"TabPFN v3.5, full split",Full training split,semantic,regression,256,1951
+"TabPFN v3.5, full split",Full training split,numeric,classification,4,1456
+"TabPFN v3.5, full split",Full training split,numeric,classification,8,1465
+"TabPFN v3.5, full split",Full training split,numeric,classification,16,1474
+"TabPFN v3.5, full split",Full training split,numeric,classification,32,1474
+"TabPFN v3.5, full split",Full training split,numeric,classification,64,1474
+"TabPFN v3.5, full split",Full training split,numeric,classification,128,1474
+"TabPFN v3.5, full split",Full training split,numeric,classification,256,1463
+"TabPFN v3.5, full split",Full training split,numeric,regression,4,1478
+"TabPFN v3.5, full split",Full training split,numeric,regression,8,1478
+"TabPFN v3.5, full split",Full training split,numeric,regression,16,1479
+"TabPFN v3.5, full split",Full training split,numeric,regression,32,1478
+"TabPFN v3.5, full split",Full training split,numeric,regression,64,1477
+"TabPFN v3.5, full split",Full training split,numeric,regression,128,1478
+"TabPFN v3.5, full split",Full training split,numeric,regression,256,1481
+"Causilo 1.5, full split",Full training split,semantic,classification,4,1643
+"Causilo 1.5, full split",Full training split,semantic,classification,8,1656
+"Causilo 1.5, full split",Full training split,semantic,classification,16,1656
+"Causilo 1.5, full split",Full training split,semantic,classification,32,1656
+"Causilo 1.5, full split",Full training split,semantic,classification,64,1656
+"Causilo 1.5, full split",Full training split,semantic,classification,128,1656
+"Causilo 1.5, full split",Full training split,semantic,classification,256,1735
+"Causilo 1.5, full split",Full training split,semantic,regression,4,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,8,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,16,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,32,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,64,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,128,2013
+"Causilo 1.5, full split",Full training split,semantic,regression,256,2013
+"Causilo 1.5, full split",Full training split,numeric,classification,4,1480
+"Causilo 1.5, full split",Full training split,numeric,classification,8,1486
+"Causilo 1.5, full split",Full training split,numeric,classification,16,1496
+"Causilo 1.5, full split",Full training split,numeric,classification,32,1496
+"Causilo 1.5, full split",Full training split,numeric,classification,64,1496
+"Causilo 1.5, full split",Full training split,numeric,classification,128,1496
+"Causilo 1.5, full split",Full training split,numeric,classification,256,1484
+"Causilo 1.5, full split",Full training split,numeric,regression,4,1483
+"Causilo 1.5, full split",Full training split,numeric,regression,8,1483
+"Causilo 1.5, full split",Full training split,numeric,regression,16,1478
+"Causilo 1.5, full split",Full training split,numeric,regression,32,1483
+"Causilo 1.5, full split",Full training split,numeric,regression,64,1479
+"Causilo 1.5, full split",Full training split,numeric,regression,128,1476
+"Causilo 1.5, full split",Full training split,numeric,regression,256,1476

@@ -1,0 +1,68 @@
+[project]
+name = "tabgym"
+version = "1.0.0"
+description = "Post-training and evaluation of LLMs for few-shot tabular learning."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.14"
+authors = [{ name = "Anonymous" }]
+keywords = ["tabular", "few-shot", "in-context learning", "large language models", "benchmark"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# The core install renders prompts, loads models and reads results.
+dependencies = [
+    "datasets",
+    "huggingface-hub",
+    "kagglehub>=0.3.13",
+    "numpy",
+    "pandas>=2.2.2",
+    "peft",
+    "pyarrow",
+    "python-dotenv",
+    "requests",
+    "safetensors",
+    "scikit-learn",
+    "scipy",
+    "torch>=2.6.0",
+    "transformers>=4.57.6,<5.0.0",
+]
+
+[project.optional-dependencies]
+# LoRA post-training (`tabgym train`).
+train = ["accelerate", "trl>=0.29,<0.30", "wandb"]
+# Scoring of LLMs with vLLM (`tabgym evaluate`, `tabgym.benchmark.episode_llm`).
+score = ["vllm>=0.12.0"]
+# Tabular baselines (`tabgym.benchmark.episode_baselines`). Each scorer imports
+# only the package of its own model, so a subset of this list is enough for a
+# subset of the baselines.
+baselines = [
+    "catboost",
+    "lightgbm",
+    "optuna",
+    "sentence-transformers",
+    "tabicl>=2.1.1",
+    "tabpfn>=6.0.6",
+    "xgboost",
+]
+# Selection of the training tables from T4 (`tabgym.data.t4`).
+corpus = ["nltk>=3.10.3", "xgboost"]
+figures = ["matplotlib"]
+dev = ["matplotlib", "nltk>=3.10.3", "pillow", "pytest", "tabicl>=2.1.1"]
+
+[project.scripts]
+# The `tabgym` command, for example `tabgym train --config ...`.
+tabgym = "tabgym.post_training.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tabgym"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]

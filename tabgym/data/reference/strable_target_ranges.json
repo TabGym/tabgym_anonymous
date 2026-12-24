@@ -1,0 +1,921 @@
+{
+ "corpus": "strable-core",
+ "margin_scales": 3.0,
+ "ranges": {
+  "st-aca-federal-upper-limits-wide-f0": {
+   "high": 13.172909453511238,
+   "low": -12.203058913350105,
+   "train_rows": 1024
+  },
+  "st-aca-federal-upper-limits-wide-f1": {
+   "high": 14.144867531955242,
+   "low": -12.567181698977947,
+   "train_rows": 1024
+  },
+  "st-aca-federal-upper-limits-wide-f2": {
+   "high": 13.1256358101964,
+   "low": -12.155785270035267,
+   "train_rows": 1024
+  },
+  "st-aijob_ai-ml-ds-salaries-f0": {
+   "high": 15.380929946899414,
+   "low": 7.17331600189209,
+   "train_rows": 1024
+  },
+  "st-aijob_ai-ml-ds-salaries-f1": {
+   "high": 15.654145240783691,
+   "low": 6.978663444519043,
+   "train_rows": 1024
+  },
+  "st-aijob_ai-ml-ds-salaries-f2": {
+   "high": 15.550217390060425,
+   "low": 7.400737047195435,
+   "train_rows": 1024
+  },
+  "st-antenna-structure-registration-f0": {
+   "high": 9.35680091381073,
+   "low": -5.287773966789246,
+   "train_rows": 1024
+  },
+  "st-antenna-structure-registration-f1": {
+   "high": 9.378379821777344,
+   "low": -3.0905213356018066,
+   "train_rows": 1024
+  },
+  "st-antenna-structure-registration-f2": {
+   "high": 9.250349581241608,
+   "low": -4.166463911533356,
+   "train_rows": 1024
+  },
+  "st-awarded-grants-f0": {
+   "high": 24.51701045036316,
+   "low": 1.8851521015167236,
+   "train_rows": 1024
+  },
+  "st-awarded-grants-f1": {
+   "high": 24.620868682861328,
+   "low": -6.173910140991211,
+   "train_rows": 1024
+  },
+  "st-awarded-grants-f2": {
+   "high": 24.303088903427124,
+   "low": -5.604993581771851,
+   "train_rows": 1024
+  },
+  "st-california-houses-f0": {
+   "high": 11.80044436454773,
+   "low": 0.4997107982635498,
+   "train_rows": 1024
+  },
+  "st-california-houses-f1": {
+   "high": 11.93389344215393,
+   "low": 4.0422117710113525,
+   "train_rows": 1024
+  },
+  "st-california-houses-f2": {
+   "high": 11.526310443878174,
+   "low": -1.8847718238830566,
+   "train_rows": 1024
+  },
+  "st-china-overseas-finance-inventory-f0": {
+   "high": 14.706461071968079,
+   "low": -7.9120988845825195,
+   "train_rows": 366
+  },
+  "st-china-overseas-finance-inventory-f1": {
+   "high": 15.288177490234375,
+   "low": -6.811806678771973,
+   "train_rows": 367
+  },
+  "st-china-overseas-finance-inventory-f2": {
+   "high": 15.177147626876831,
+   "low": -8.382785439491272,
+   "train_rows": 367
+  },
+  "st-college-creditcard-marketing-f0": {
+   "high": 29.85686445236206,
+   "low": -14.999311923980713,
+   "train_rows": 1024
+  },
+  "st-college-creditcard-marketing-f1": {
+   "high": 31.24643337726593,
+   "low": -16.245381474494934,
+   "train_rows": 1024
+  },
+  "st-college-creditcard-marketing-f2": {
+   "high": 31.28657066822052,
+   "low": -16.285518765449524,
+   "train_rows": 1024
+  },
+  "st-college-deposit-product-marketing-f0": {
+   "high": 15.274196028709412,
+   "low": -4.864855170249939,
+   "train_rows": 906
+  },
+  "st-college-deposit-product-marketing-f1": {
+   "high": 15.404230117797852,
+   "low": -3.4525599479675293,
+   "train_rows": 906
+  },
+  "st-college-deposit-product-marketing-f2": {
+   "high": 15.512062430381775,
+   "low": -4.65900456905365,
+   "train_rows": 906
+  },
+  "st-colleges-and-universities-f0": {
+   "high": 6.401915043592453,
+   "low": -4.272430986166,
+   "train_rows": 1024
+  },
+  "st-colleges-and-universities-f1": {
+   "high": 6.55606871843338,
+   "low": -4.460204064846039,
+   "train_rows": 1024
+  },
+  "st-colleges-and-universities-f2": {
+   "high": 6.288974076509476,
+   "low": -4.193109422922134,
+   "train_rows": 1024
+  },
+  "st-commitments-in-trust-funds-f0": {
+   "high": 87.32857131958008,
+   "low": -81.64466094970703,
+   "train_rows": 1024
+  },
+  "st-commitments-in-trust-funds-f1": {
+   "high": 88.07376408576965,
+   "low": -85.15213894844055,
+   "train_rows": 1024
+  },
+  "st-commitments-in-trust-funds-f2": {
+   "high": 84.45490550994873,
+   "low": -82.75478458404541,
+   "train_rows": 1024
+  },
+  "st-conflict-events_wide-f0": {
+   "high": 15.147248983383179,
+   "low": -8.329416990280151,
+   "train_rows": 1013
+  },
+  "st-conflict-events_wide-f1": {
+   "high": 14.811718940734863,
+   "low": -7.932362079620361,
+   "train_rows": 1013
+  },
+  "st-conflict-events_wide-f2": {
+   "high": 14.354696273803711,
+   "low": -7.475339412689209,
+   "train_rows": 1014
+  },
+  "st-contract-awards-investment-project-financing-f0": {
+   "high": 26.96601891517639,
+   "low": -8.219666421413422,
+   "train_rows": 1024
+  },
+  "st-contract-awards-investment-project-financing-f1": {
+   "high": 27.060937881469727,
+   "low": -7.6839035749435425,
+   "train_rows": 1024
+  },
+  "st-contract-awards-investment-project-financing-f2": {
+   "high": 27.101812601089478,
+   "low": -8.197327733039856,
+   "train_rows": 1024
+  },
+  "st-contributions-to-financial-intermediary-funds-f0": {
+   "high": 1407.8423957824707,
+   "low": -454.36825627088547,
+   "train_rows": 1024
+  },
+  "st-contributions-to-financial-intermediary-funds-f1": {
+   "high": 1414.0611267089844,
+   "low": -460.6429854929447,
+   "train_rows": 1024
+  },
+  "st-contributions-to-financial-intermediary-funds-f2": {
+   "high": 1422.4761753082275,
+   "low": -474.78068590164185,
+   "train_rows": 1024
+  },
+  "st-corporate-procurement-contract-awards-f0": {
+   "high": 20.88507890701294,
+   "low": 9.946720600128174,
+   "train_rows": 1024
+  },
+  "st-corporate-procurement-contract-awards-f1": {
+   "high": 19.541996717453003,
+   "low": 8.990271806716919,
+   "train_rows": 1024
+  },
+  "st-corporate-procurement-contract-awards-f2": {
+   "high": 20.76102328300476,
+   "low": 8.591763734817505,
+   "train_rows": 1024
+  },
+  "st-covid-clinical-trials-f0": {
+   "high": 14.255621194839478,
+   "low": -3.976440668106079,
+   "train_rows": 1024
+  },
+  "st-covid-clinical-trials-f1": {
+   "high": 13.13200032711029,
+   "low": -4.0852378606796265,
+   "train_rows": 1024
+  },
+  "st-covid-clinical-trials-f2": {
+   "high": 12.861742615699768,
+   "low": -3.8685632944107056,
+   "train_rows": 1024
+  },
+  "st-disbursements-in-trust-funds-f0": {
+   "high": 6.976442293263972,
+   "low": -1.6333342352882028,
+   "train_rows": 1024
+  },
+  "st-disbursements-in-trust-funds-f1": {
+   "high": 7.211799879558384,
+   "low": -1.7705021100118756,
+   "train_rows": 1024
+  },
+  "st-disbursements-in-trust-funds-f2": {
+   "high": 8.977456584572792,
+   "low": -2.0387041717767715,
+   "train_rows": 1024
+  },
+  "st-discretionary-grant-f0": {
+   "high": 23.822583198547363,
+   "low": -2.5284223556518555,
+   "train_rows": 1024
+  },
+  "st-discretionary-grant-f1": {
+   "high": 22.820853233337402,
+   "low": -2.0844435691833496,
+   "train_rows": 1024
+  },
+  "st-discretionary-grant-f2": {
+   "high": 24.099260568618774,
+   "low": -2.540480375289917,
+   "train_rows": 1024
+  },
+  "st-electric-generating-plants-f0": {
+   "high": 27.770915508270264,
+   "low": -10.595902919769287,
+   "train_rows": 1024
+  },
+  "st-electric-generating-plants-f1": {
+   "high": 27.82258367538452,
+   "low": -10.992927074432373,
+   "train_rows": 1024
+  },
+  "st-electric-generating-plants-f2": {
+   "high": 28.10634970664978,
+   "low": -11.295562505722046,
+   "train_rows": 1024
+  },
+  "st-electric-retail-service-territories-f0": {
+   "high": 27.740166902542114,
+   "low": -4.560601472854614,
+   "train_rows": 1024
+  },
+  "st-electric-retail-service-territories-f1": {
+   "high": 27.594963550567627,
+   "low": -3.291182041168213,
+   "train_rows": 1024
+  },
+  "st-electric-retail-service-territories-f2": {
+   "high": 27.757827281951904,
+   "low": -3.067272663116455,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-cash-transfers-f0": {
+   "high": 33.37430065870285,
+   "low": -16.652630031108856,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-cash-transfers-f1": {
+   "high": 32.397908091545105,
+   "low": -21.957631945610046,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-cash-transfers-f2": {
+   "high": 30.96064043045044,
+   "low": -15.394182205200195,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-commitments-f0": {
+   "high": 28.263990879058838,
+   "low": -6.407934188842773,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-commitments-f1": {
+   "high": 28.23592519760132,
+   "low": -2.7871060371398926,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-commitments-f2": {
+   "high": 27.219438552856445,
+   "low": -1.7480101585388184,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-funding-decisions-f0": {
+   "high": 28.45361089706421,
+   "low": -6.278876781463623,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-funding-decisions-f1": {
+   "high": 29.85972261428833,
+   "low": -8.94823008775711,
+   "train_rows": 1024
+  },
+  "st-financial-intermediary-funds-funding-decisions-f2": {
+   "high": 28.84238290786743,
+   "low": -8.119855225086212,
+   "train_rows": 1024
+  },
+  "st-financial-management-f0": {
+   "high": 40.55841565132141,
+   "low": -37.293755769729614,
+   "train_rows": 1024
+  },
+  "st-financial-management-f1": {
+   "high": 55.680521965026855,
+   "low": -53.58582592010498,
+   "train_rows": 1024
+  },
+  "st-financial-management-f2": {
+   "high": 56.9091694355011,
+   "low": -52.842353105545044,
+   "train_rows": 1024
+  },
+  "st-first-time-nadac-rates-f0": {
+   "high": 17.856414139270782,
+   "low": -13.837387382984161,
+   "train_rows": 753
+  },
+  "st-first-time-nadac-rates-f1": {
+   "high": 19.018548041582108,
+   "low": -14.328063517808914,
+   "train_rows": 753
+  },
+  "st-first-time-nadac-rates-f2": {
+   "high": 18.773565648123622,
+   "low": -14.588120816275477,
+   "train_rows": 754
+  },
+  "st-food-prices_wide-f0": {
+   "high": 10.823383994400501,
+   "low": -13.190697379410267,
+   "train_rows": 1024
+  },
+  "st-food-prices_wide-f1": {
+   "high": 11.946023620665073,
+   "low": -12.000958122313023,
+   "train_rows": 1024
+  },
+  "st-food-prices_wide-f2": {
+   "high": 12.534673027694225,
+   "low": -11.962989144027233,
+   "train_rows": 1024
+  },
+  "st-foreign-gift-and-contract-f0": {
+   "high": 28.787126302719116,
+   "low": -10.946264505386353,
+   "train_rows": 1024
+  },
+  "st-foreign-gift-and-contract-f1": {
+   "high": 28.72406816482544,
+   "low": -20.292195796966553,
+   "train_rows": 1024
+  },
+  "st-foreign-gift-and-contract-f2": {
+   "high": 29.37619709968567,
+   "low": -11.54656720161438,
+   "train_rows": 1024
+  },
+  "st-fts-funding-f0": {
+   "high": 27.96077060699463,
+   "low": -26.629494667053223,
+   "train_rows": 1024
+  },
+  "st-fts-funding-f1": {
+   "high": 29.64749789237976,
+   "low": -28.03454089164734,
+   "train_rows": 1024
+  },
+  "st-fts-funding-f2": {
+   "high": 29.24431324005127,
+   "low": -25.670194625854492,
+   "train_rows": 1024
+  },
+  "st-fts-requirement-and-funding-f0": {
+   "high": 1655.6802444458008,
+   "low": -516.3344192504883,
+   "train_rows": 1024
+  },
+  "st-fts-requirement-and-funding-f1": {
+   "high": 1441.6137199401855,
+   "low": -476.42267990112305,
+   "train_rows": 1024
+  },
+  "st-fts-requirement-and-funding-f2": {
+   "high": 1612.7597274780273,
+   "low": -473.41390228271484,
+   "train_rows": 1024
+  },
+  "st-global-dams-database-f0": {
+   "high": 25.12678036093712,
+   "low": -13.22180637717247,
+   "train_rows": 1024
+  },
+  "st-global-dams-database-f1": {
+   "high": 24.509485691785812,
+   "low": -13.507035702466965,
+   "train_rows": 1024
+  },
+  "st-global-dams-database-f2": {
+   "high": 23.965131729841232,
+   "low": -12.15209385752678,
+   "train_rows": 1024
+  },
+  "st-global-power-plant-f0": {
+   "high": 16.887320041656494,
+   "low": -7.873968601226807,
+   "train_rows": 1024
+  },
+  "st-global-power-plant-f1": {
+   "high": 16.712082386016846,
+   "low": -8.12415075302124,
+   "train_rows": 1024
+  },
+  "st-global-power-plant-f2": {
+   "high": 16.65458309650421,
+   "low": -8.508743405342102,
+   "train_rows": 1024
+  },
+  "st-grant-f0": {
+   "high": 25.71938729286194,
+   "low": -2.2715423107147217,
+   "train_rows": 1024
+  },
+  "st-grant-f1": {
+   "high": 26.176175355911255,
+   "low": -2.1675522327423096,
+   "train_rows": 1024
+  },
+  "st-grant-f2": {
+   "high": 25.371939659118652,
+   "low": -1.7126188278198242,
+   "train_rows": 1024
+  },
+  "st-historic-perimeters-wildfires-f0": {
+   "high": 25.017031848430634,
+   "low": -11.823671188671142,
+   "train_rows": 1024
+  },
+  "st-historic-perimeters-wildfires-f1": {
+   "high": 24.837398767471313,
+   "low": -11.50167645397596,
+   "train_rows": 1024
+  },
+  "st-historic-perimeters-wildfires-f2": {
+   "high": 24.424678027629852,
+   "low": -11.960849983152002,
+   "train_rows": 1024
+  },
+  "st-hospitals-f0": {
+   "high": 13.228910446166992,
+   "low": -5.195576190948486,
+   "train_rows": 1024
+  },
+  "st-hospitals-f1": {
+   "high": 13.124142169952393,
+   "low": -5.057620525360107,
+   "train_rows": 1024
+  },
+  "st-hospitals-f2": {
+   "high": 13.153764724731445,
+   "low": -5.422711372375488,
+   "train_rows": 1024
+  },
+  "st-ibrd-statement-loans-guarantees-f0": {
+   "high": 1833.4361114501953,
+   "low": -688.7218780517578,
+   "train_rows": 1024
+  },
+  "st-ibrd-statement-loans-guarantees-f1": {
+   "high": 2044.5276107788086,
+   "low": -682.7647933959961,
+   "train_rows": 1024
+  },
+  "st-ibrd-statement-loans-guarantees-f2": {
+   "high": 2261.1897315979004,
+   "low": -707.5733985900879,
+   "train_rows": 1024
+  },
+  "st-ida-statement-credits-grants-guarantees-f0": {
+   "high": 1518.0554389953613,
+   "low": -518.0554389953613,
+   "train_rows": 1024
+  },
+  "st-ida-statement-credits-grants-guarantees-f1": {
+   "high": 1559.5857620239258,
+   "low": -559.5857620239258,
+   "train_rows": 1024
+  },
+  "st-ida-statement-credits-grants-guarantees-f2": {
+   "high": 1553.6686401367188,
+   "low": -553.6686401367188,
+   "train_rows": 1024
+  },
+  "st-ifc-advisory-services-projects-f0": {
+   "high": 545.0237808227539,
+   "low": -152.53702545166016,
+   "train_rows": 1024
+  },
+  "st-ifc-advisory-services-projects-f1": {
+   "high": 542.3047790527344,
+   "low": -149.81802368164062,
+   "train_rows": 1024
+  },
+  "st-ifc-advisory-services-projects-f2": {
+   "high": 425.91801834106445,
+   "low": -155.13933181762695,
+   "train_rows": 1024
+  },
+  "st-ifc-investment-service-projects-f0": {
+   "high": 11.791123390197754,
+   "low": -4.787058383226395,
+   "train_rows": 1024
+  },
+  "st-ifc-investment-service-projects-f1": {
+   "high": 11.51054573059082,
+   "low": -4.581988278776407,
+   "train_rows": 1024
+  },
+  "st-ifc-investment-service-projects-f2": {
+   "high": 11.538057684898376,
+   "low": -4.533992677927017,
+   "train_rows": 1024
+  },
+  "st-industry-payments-entity-f0": {
+   "high": 31.15728211402893,
+   "low": -26.894747018814087,
+   "train_rows": 1024
+  },
+  "st-industry-payments-entity-f1": {
+   "high": 31.821705102920532,
+   "low": -27.94434380531311,
+   "train_rows": 1024
+  },
+  "st-industry-payments-entity-f2": {
+   "high": 31.943812131881714,
+   "low": -28.176783323287964,
+   "train_rows": 1024
+  },
+  "st-industry-payments-project-f0": {
+   "high": 33.849509477615356,
+   "low": -29.201001405715942,
+   "train_rows": 1024
+  },
+  "st-industry-payments-project-f1": {
+   "high": 33.321693420410156,
+   "low": -28.62962532043457,
+   "train_rows": 1024
+  },
+  "st-industry-payments-project-f2": {
+   "high": 33.83754110336304,
+   "low": -30.992276668548584,
+   "train_rows": 1024
+  },
+  "st-insurance-company-complaints-f0": {
+   "high": 22.006854868602137,
+   "low": -8.368034220408777,
+   "train_rows": 1024
+  },
+  "st-insurance-company-complaints-f1": {
+   "high": 20.588481055995747,
+   "low": -8.315209495326801,
+   "train_rows": 1024
+  },
+  "st-insurance-company-complaints-f2": {
+   "high": 20.897722219100753,
+   "low": -8.461797689071457,
+   "train_rows": 1024
+  },
+  "st-journal-ranking_wide-f0": {
+   "high": 11.545353531837463,
+   "low": -5.199717164039612,
+   "train_rows": 1024
+  },
+  "st-journal-ranking_wide-f1": {
+   "high": 11.016620874404907,
+   "low": -4.307316541671753,
+   "train_rows": 1024
+  },
+  "st-journal-ranking_wide-f2": {
+   "high": 11.047786235809326,
+   "low": -4.882368564605713,
+   "train_rows": 1024
+  },
+  "st-local-government-renewable-action-f0": {
+   "high": 17.477197587490082,
+   "low": -17.534131467342377,
+   "train_rows": 888
+  },
+  "st-local-government-renewable-action-f1": {
+   "high": 16.74966824054718,
+   "low": -16.765780091285706,
+   "train_rows": 889
+  },
+  "st-local-government-renewable-action-f2": {
+   "high": 16.568413257598877,
+   "low": -16.83237886428833,
+   "train_rows": 889
+  },
+  "st-local-law-enforcements-f0": {
+   "high": 12.471611499786377,
+   "low": -4.726608753204346,
+   "train_rows": 1024
+  },
+  "st-local-law-enforcements-f1": {
+   "high": 12.03338211774826,
+   "low": -4.539508044719696,
+   "train_rows": 1024
+  },
+  "st-local-law-enforcements-f2": {
+   "high": 13.31708812713623,
+   "low": -4.158883094787598,
+   "train_rows": 1024
+  },
+  "st-managed-care-enrollment-f0": {
+   "high": 30.386285305023193,
+   "low": -15.97490930557251,
+   "train_rows": 1024
+  },
+  "st-managed-care-enrollment-f1": {
+   "high": 30.269237756729126,
+   "low": -15.854844331741333,
+   "train_rows": 1024
+  },
+  "st-managed-care-enrollment-f2": {
+   "high": 30.006245374679565,
+   "low": -15.591851949691772,
+   "train_rows": 1024
+  },
+  "st-mercari-f0": {
+   "high": 9.23655652999878,
+   "low": -2.7488722801208496,
+   "train_rows": 1024
+  },
+  "st-mercari-f1": {
+   "high": 10.432106018066406,
+   "low": -3.1082754135131836,
+   "train_rows": 1024
+  },
+  "st-mercari-f2": {
+   "high": 8.83791732788086,
+   "low": -1.3625779151916504,
+   "train_rows": 1024
+  },
+  "st-miga-issued-projects-f0": {
+   "high": 2124.006404876709,
+   "low": -826.850528717041,
+   "train_rows": 412
+  },
+  "st-miga-issued-projects-f1": {
+   "high": 2068.54638671875,
+   "low": -829.1785926818848,
+   "train_rows": 413
+  },
+  "st-miga-issued-projects-f2": {
+   "high": 2125.600143432617,
+   "low": -851.214282989502,
+   "train_rows": 413
+  },
+  "st-mlr-summary-reports-f0": {
+   "high": 5.325676441192627,
+   "low": 3.333979368209839,
+   "train_rows": 1024
+  },
+  "st-mlr-summary-reports-f1": {
+   "high": 5.856971740722656,
+   "low": 3.2859866619110107,
+   "train_rows": 1024
+  },
+  "st-mlr-summary-reports-f2": {
+   "high": 5.860379934310913,
+   "low": 3.282578468322754,
+   "train_rows": 1024
+  },
+  "st-museums-f0": {
+   "high": 61.50257349014282,
+   "low": -38.321369647979736,
+   "train_rows": 1024
+  },
+  "st-museums-f1": {
+   "high": 60.90079879760742,
+   "low": -49.57020568847656,
+   "train_rows": 1024
+  },
+  "st-museums-f2": {
+   "high": 61.451841831207275,
+   "low": -49.10628938674927,
+   "train_rows": 1024
+  },
+  "st-national-average-drug-acquisition-cost-f0": {
+   "high": 19.647364675998688,
+   "low": -16.438173830509186,
+   "train_rows": 1024
+  },
+  "st-national-average-drug-acquisition-cost-f1": {
+   "high": 20.25731411576271,
+   "low": -17.47477188706398,
+   "train_rows": 1024
+  },
+  "st-national-average-drug-acquisition-cost-f2": {
+   "high": 21.540099531412125,
+   "low": -17.21440115571022,
+   "train_rows": 1024
+  },
+  "st-oil-natural-gas-platform-f0": {
+   "high": 12.51346230506897,
+   "low": -1.292227029800415,
+   "train_rows": 1024
+  },
+  "st-oil-natural-gas-platform-f1": {
+   "high": 11.995414733886719,
+   "low": -1.4047980308532715,
+   "train_rows": 1024
+  },
+  "st-oil-natural-gas-platform-f2": {
+   "high": 12.164403676986694,
+   "low": -3.7705085277557373,
+   "train_rows": 1024
+  },
+  "st-pol-terminal-f0": {
+   "high": 397.85219955444336,
+   "low": -105.45040512084961,
+   "train_rows": 1024
+  },
+  "st-pol-terminal-f1": {
+   "high": 461.82759189605713,
+   "low": -109.59694004058838,
+   "train_rows": 1024
+  },
+  "st-pol-terminal-f2": {
+   "high": 567.5256690979004,
+   "low": -111.23541641235352,
+   "train_rows": 1024
+  },
+  "st-power-plants-f0": {
+   "high": 17.45577844977379,
+   "low": -12.588243812322617,
+   "train_rows": 1024
+  },
+  "st-power-plants-f1": {
+   "high": 17.330965131521225,
+   "low": -12.506177514791489,
+   "train_rows": 1024
+  },
+  "st-power-plants-f2": {
+   "high": 17.07002705335617,
+   "low": -12.261997878551483,
+   "train_rows": 1024
+  },
+  "st-prison-boundaries-f0": {
+   "high": 31.946101665496826,
+   "low": -11.648064851760864,
+   "train_rows": 1024
+  },
+  "st-prison-boundaries-f1": {
+   "high": 30.9390926361084,
+   "low": -11.785064697265625,
+   "train_rows": 1024
+  },
+  "st-prison-boundaries-f2": {
+   "high": 32.57302260398865,
+   "low": -12.129834294319153,
+   "train_rows": 1024
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f0": {
+   "high": 26.03060030937195,
+   "low": -1.0484769344329834,
+   "train_rows": 1024
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f1": {
+   "high": 26.086970567703247,
+   "low": -2.401350259780884,
+   "train_rows": 1024
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f2": {
+   "high": 25.369096279144287,
+   "low": -0.47300195693969727,
+   "train_rows": 1024
+  },
+  "st-schools-f0": {
+   "high": 6.474758803844452,
+   "low": -1.2372538447380066,
+   "train_rows": 1024
+  },
+  "st-schools-f1": {
+   "high": 6.217893362045288,
+   "low": -1.2550485134124756,
+   "train_rows": 1024
+  },
+  "st-schools-f2": {
+   "high": 7.947054743766785,
+   "low": -1.2599462270736694,
+   "train_rows": 1024
+  },
+  "st-sf-building-permits-f0": {
+   "high": 12.944336652755737,
+   "low": -5.837730646133423,
+   "train_rows": 1024
+  },
+  "st-sf-building-permits-f1": {
+   "high": 13.314133644104004,
+   "low": -6.2383246421813965,
+   "train_rows": 1024
+  },
+  "st-sf-building-permits-f2": {
+   "high": 13.119735717773438,
+   "low": -6.2383246421813965,
+   "train_rows": 1024
+  },
+  "st-summary-of-deposit_wide-f0": {
+   "high": 26.749391317367554,
+   "low": 0.8859951496124268,
+   "train_rows": 1024
+  },
+  "st-summary-of-deposit_wide-f1": {
+   "high": 25.08335781097412,
+   "low": 0.8241863250732422,
+   "train_rows": 1024
+  },
+  "st-summary-of-deposit_wide-f2": {
+   "high": 26.899903297424316,
+   "low": 0.7354831695556641,
+   "train_rows": 1024
+  },
+  "st-total-contributions-ibrd-ida-ifc-f0": {
+   "high": 26.53941535949707,
+   "low": -2.553919792175293,
+   "train_rows": 1024
+  },
+  "st-total-contributions-ibrd-ida-ifc-f1": {
+   "high": 26.716171503067017,
+   "low": -3.6084296703338623,
+   "train_rows": 1024
+  },
+  "st-total-contributions-ibrd-ida-ifc-f2": {
+   "high": 27.17096185684204,
+   "low": -5.808777332305908,
+   "train_rows": 1024
+  },
+  "st-transmission-towers-f0": {
+   "high": 11.287489533424377,
+   "low": -3.3179208040237427,
+   "train_rows": 1024
+  },
+  "st-transmission-towers-f1": {
+   "high": 11.113086700439453,
+   "low": -3.362277030944824,
+   "train_rows": 1024
+  },
+  "st-transmission-towers-f2": {
+   "high": 11.806919276714325,
+   "low": -3.485667407512665,
+   "train_rows": 1024
+  },
+  "st-us-school-bus-fleet-f0": {
+   "high": 8.424362421035767,
+   "low": -4.399010896682739,
+   "train_rows": 1024
+  },
+  "st-us-school-bus-fleet-f1": {
+   "high": 7.5790159702301025,
+   "low": -3.5359647274017334,
+   "train_rows": 1024
+  },
+  "st-us-school-bus-fleet-f2": {
+   "high": 8.147867202758789,
+   "low": -4.158883094787598,
+   "train_rows": 1024
+  },
+  "st-wine-dataset-f0": {
+   "high": 8.814157962799072,
+   "low": -1.1429370641708374,
+   "train_rows": 860
+  },
+  "st-wine-dataset-f1": {
+   "high": 8.262624502182007,
+   "low": -0.7199605703353882,
+   "train_rows": 860
+  },
+  "st-wine-dataset-f2": {
+   "high": 8.573837041854858,
+   "low": -0.9026161432266235,
+   "train_rows": 860
+  }
+ }
+}

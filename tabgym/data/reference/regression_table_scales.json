@@ -1,0 +1,2506 @@
+{
+ "description": "IQR (std when the IQR is zero) of each regression task's train-row targets; the divisor of the reported normalized RMSE.",
+ "corpora": [
+  "beyondarena-core",
+  "strable-core",
+  "multabench-core"
+ ],
+ "scales": {
+  "ba-5g_energy_consumption-s0": {
+   "scale": 19.282511210000003,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-5g_energy_consumption-s1": {
+   "scale": 16.180866967500002,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-airfoil_self_noise-s0": {
+   "scale": 9.776499999999999,
+   "kind": "iqr",
+   "train_rows": 1002,
+   "corpus": "beyondarena-core"
+  },
+  "ba-allstate_claims_severity-s0": {
+   "scale": 1.0804034577246941,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s0": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s1": {
+   "scale": 1.3862943611198906,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s10": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s11": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s2": {
+   "scale": 1.3862943611198906,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s3": {
+   "scale": 1.3862943611198906,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s4": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s5": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s6": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s7": {
+   "scale": 1.5404450409471488,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s8": {
+   "scale": 1.3862943611198906,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-blood_tests_drink_prediction-s9": {
+   "scale": 1.3862943611198906,
+   "kind": "iqr",
+   "train_rows": 230,
+   "corpus": "beyondarena-core"
+  },
+  "ba-body_density_prediction-s0": {
+   "scale": 0.0275249999999998,
+   "kind": "iqr",
+   "train_rows": 168,
+   "corpus": "beyondarena-core"
+  },
+  "ba-body_density_prediction-s1": {
+   "scale": 0.030774999999999997,
+   "kind": "iqr",
+   "train_rows": 168,
+   "corpus": "beyondarena-core"
+  },
+  "ba-body_density_prediction-s2": {
+   "scale": 0.026675000000000004,
+   "kind": "iqr",
+   "train_rows": 168,
+   "corpus": "beyondarena-core"
+  },
+  "ba-body_density_prediction-s3": {
+   "scale": 0.027349999999999985,
+   "kind": "iqr",
+   "train_rows": 168,
+   "corpus": "beyondarena-core"
+  },
+  "ba-california_house_prices_2020-s0": {
+   "scale": 0.9798031136379883,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s0": {
+   "scale": 1.5811527366899023,
+   "kind": "iqr",
+   "train_rows": 107,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s1": {
+   "scale": 1.105178210566451,
+   "kind": "iqr",
+   "train_rows": 107,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s2": {
+   "scale": 1.267995352991119,
+   "kind": "iqr",
+   "train_rows": 108,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s3": {
+   "scale": 1.370166607716084,
+   "kind": "iqr",
+   "train_rows": 107,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s4": {
+   "scale": 1.1010398867241218,
+   "kind": "iqr",
+   "train_rows": 107,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cirrhosis_patient_survival_prediction-s5": {
+   "scale": 1.1328501782915295,
+   "kind": "iqr",
+   "train_rows": 108,
+   "corpus": "beyondarena-core"
+  },
+  "ba-climate_model_weather_forecasting_1m-s0": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-coffee_rating_prediction-s0": {
+   "scale": 2.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-coffee_rating_prediction-s1": {
+   "scale": 2.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-coffee_rating_prediction-s2": {
+   "scale": 2.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-concrete_compressive_strength-s0": {
+   "scale": 22.484304840640974,
+   "kind": "iqr",
+   "train_rows": 686,
+   "corpus": "beyondarena-core"
+  },
+  "ba-cooking_time_1m-s0": {
+   "scale": 0.9087780117988586,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-delivery_eta_1m-s0": {
+   "scale": 1.0501122176647186,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-diamonds-s0": {
+   "scale": 1.7525823441722244,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-early_learning_predictors-s0": {
+   "scale": 22.5925,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-electric_motor_temperature_prediction-s0": {
+   "scale": 23.052267029676777,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-fiat_500-s0": {
+   "scale": 2822.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-fiat_500-s1": {
+   "scale": 3072.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-food_delivery_time-s0": {
+   "scale": 13.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s0": {
+   "scale": 2.1080785712988908,
+   "kind": "iqr",
+   "train_rows": 344,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s1": {
+   "scale": 1.9600947840472698,
+   "kind": "iqr",
+   "train_rows": 345,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s2": {
+   "scale": 2.0241930674493576,
+   "kind": "iqr",
+   "train_rows": 345,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s3": {
+   "scale": 1.9905991707688544,
+   "kind": "iqr",
+   "train_rows": 344,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s4": {
+   "scale": 2.020222182019865,
+   "kind": "iqr",
+   "train_rows": 345,
+   "corpus": "beyondarena-core"
+  },
+  "ba-forest_fires-s5": {
+   "scale": 2.102913897864978,
+   "kind": "iqr",
+   "train_rows": 345,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s0": {
+   "scale": 0.20002194075000002,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s1": {
+   "scale": 0.19905073525000005,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s10": {
+   "scale": 0.20010792700000002,
+   "kind": "iqr",
+   "train_rows": 964,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s11": {
+   "scale": 0.19809622949999994,
+   "kind": "iqr",
+   "train_rows": 943,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s12": {
+   "scale": 0.19860606024999994,
+   "kind": "iqr",
+   "train_rows": 922,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s13": {
+   "scale": 0.20240555550000006,
+   "kind": "iqr",
+   "train_rows": 903,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s14": {
+   "scale": 0.20153518250000013,
+   "kind": "iqr",
+   "train_rows": 884,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s15": {
+   "scale": 0.20224431750000005,
+   "kind": "iqr",
+   "train_rows": 864,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s16": {
+   "scale": 0.201587752,
+   "kind": "iqr",
+   "train_rows": 844,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s17": {
+   "scale": 0.20244269250000002,
+   "kind": "iqr",
+   "train_rows": 823,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s2": {
+   "scale": 0.19990636475,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s3": {
+   "scale": 0.20011869575000008,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s4": {
+   "scale": 0.20009050949999996,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s5": {
+   "scale": 0.20017604224999996,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s6": {
+   "scale": 0.20002936150000006,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s7": {
+   "scale": 0.20021675549999995,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s8": {
+   "scale": 0.200258814,
+   "kind": "iqr",
+   "train_rows": 1005,
+   "corpus": "beyondarena-core"
+  },
+  "ba-garments_worker_productivity-s9": {
+   "scale": 0.20020273599999994,
+   "kind": "iqr",
+   "train_rows": 985,
+   "corpus": "beyondarena-core"
+  },
+  "ba-healthcare_insurance_expenses-s0": {
+   "scale": 1.2225589608369987,
+   "kind": "iqr",
+   "train_rows": 892,
+   "corpus": "beyondarena-core"
+  },
+  "ba-healthcare_insurance_expenses-s1": {
+   "scale": 1.3263896109500664,
+   "kind": "iqr",
+   "train_rows": 892,
+   "corpus": "beyondarena-core"
+  },
+  "ba-houses-s0": {
+   "scale": 0.7885343891974657,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-immoscout_german_house_prices-s0": {
+   "scale": 0.9942423682497825,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-maps_router_eta_1m-s0": {
+   "scale": 0.4554147720336914,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mercari_price_suggestion_1m-s0": {
+   "scale": 1.0033021088637848,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mercedes_benz_greener_manufacturing-s0": {
+   "scale": 18.38000000000001,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mercedes_benz_greener_manufacturing-s1": {
+   "scale": 18.545,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mercedes_benz_greener_manufacturing-s2": {
+   "scale": 18.25999999999999,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mercedes_benz_greener_manufacturing-s3": {
+   "scale": 18.539999999999992,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-miami_housing-s0": {
+   "scale": 0.5873216567560977,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mutual_funds_india-s0": {
+   "scale": 20.9,
+   "kind": "iqr",
+   "train_rows": 528,
+   "corpus": "beyondarena-core"
+  },
+  "ba-mutual_funds_india-s1": {
+   "scale": 20.700000000000003,
+   "kind": "iqr",
+   "train_rows": 529,
+   "corpus": "beyondarena-core"
+  },
+  "ba-obesity_estimation-s0": {
+   "scale": 6.021694487150313,
+   "kind": "iqr",
+   "train_rows": 332,
+   "corpus": "beyondarena-core"
+  },
+  "ba-obesity_estimation-s1": {
+   "scale": 6.1007239986871085,
+   "kind": "iqr",
+   "train_rows": 332,
+   "corpus": "beyondarena-core"
+  },
+  "ba-obesity_estimation-s2": {
+   "scale": 4.974134945935134,
+   "kind": "iqr",
+   "train_rows": 332,
+   "corpus": "beyondarena-core"
+  },
+  "ba-obesity_estimation-s3": {
+   "scale": 5.396897738724629,
+   "kind": "iqr",
+   "train_rows": 332,
+   "corpus": "beyondarena-core"
+  },
+  "ba-obesity_estimation-s4": {
+   "scale": 5.714016949386515,
+   "kind": "iqr",
+   "train_rows": 332,
+   "corpus": "beyondarena-core"
+  },
+  "ba-physiochemical_protein-s0": {
+   "scale": 10.90175,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-qsar_aquatic_toxicity-s0": {
+   "scale": 1.9749999999999996,
+   "kind": "iqr",
+   "train_rows": 364,
+   "corpus": "beyondarena-core"
+  },
+  "ba-qsar_fish_toxicity-s0": {
+   "scale": 1.6989999999999998,
+   "kind": "iqr",
+   "train_rows": 605,
+   "corpus": "beyondarena-core"
+  },
+  "ba-qsar_fish_toxicity-s1": {
+   "scale": 1.653,
+   "kind": "iqr",
+   "train_rows": 605,
+   "corpus": "beyondarena-core"
+  },
+  "ba-qsar_tid_11-s0": {
+   "scale": 2.1384999999999996,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-rossmann_store_sales-s0": {
+   "scale": 3520.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-rossmann_store_sales-s1": {
+   "scale": 3370.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-santander_transaction_value-s0": {
+   "scale": 2.5902656237805406,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sat11_hand_algo_runtime-s0": {
+   "scale": 3.20300223368295,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sat11_hand_algo_runtime-s1": {
+   "scale": 2.7430730414882376,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sat11_hand_algo_runtime-s2": {
+   "scale": 2.8904160541656623,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sberbank_housing_market_forecasting-s0": {
+   "scale": 0.48741862932616975,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sberbank_housing_market_forecasting-s1": {
+   "scale": 0.5265739554503437,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sberbank_housing_market_forecasting-s2": {
+   "scale": 0.5756803854460539,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sf_permit_time-s0": {
+   "scale": 2.6682101533336935,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sf_permit_time-s1": {
+   "scale": 2.6297457940716846,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sf_permit_time-s2": {
+   "scale": 2.6951185853957886,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-sf_permit_time-s3": {
+   "scale": 2.5650746771117356,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s0": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 432,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s1": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 433,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s2": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 433,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s3": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 432,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s4": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 433,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s5": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 433,
+   "corpus": "beyondarena-core"
+  },
+  "ba-student_portuguese_performance-s6": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 432,
+   "corpus": "beyondarena-core"
+  },
+  "ba-superconductivity-s0": {
+   "scale": 57.225,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s0": {
+   "scale": 16.035999999999998,
+   "kind": "iqr",
+   "train_rows": 321,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s1": {
+   "scale": 12.688000000000002,
+   "kind": "iqr",
+   "train_rows": 354,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s10": {
+   "scale": 11.9635,
+   "kind": "iqr",
+   "train_rows": 338,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s11": {
+   "scale": 10.862000000000002,
+   "kind": "iqr",
+   "train_rows": 339,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s12": {
+   "scale": 17.130999999999997,
+   "kind": "iqr",
+   "train_rows": 336,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s13": {
+   "scale": 11.664000000000001,
+   "kind": "iqr",
+   "train_rows": 344,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s14": {
+   "scale": 11.623999999999999,
+   "kind": "iqr",
+   "train_rows": 324,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s15": {
+   "scale": 16.815,
+   "kind": "iqr",
+   "train_rows": 334,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s16": {
+   "scale": 12.502999999999997,
+   "kind": "iqr",
+   "train_rows": 345,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s17": {
+   "scale": 11.509,
+   "kind": "iqr",
+   "train_rows": 325,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s18": {
+   "scale": 17.598000000000003,
+   "kind": "iqr",
+   "train_rows": 325,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s19": {
+   "scale": 12.8445,
+   "kind": "iqr",
+   "train_rows": 335,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s2": {
+   "scale": 11.174000000000003,
+   "kind": "iqr",
+   "train_rows": 329,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s20": {
+   "scale": 11.133,
+   "kind": "iqr",
+   "train_rows": 344,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s21": {
+   "scale": 17.598000000000003,
+   "kind": "iqr",
+   "train_rows": 327,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s22": {
+   "scale": 16.567,
+   "kind": "iqr",
+   "train_rows": 344,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s23": {
+   "scale": 8.878,
+   "kind": "iqr",
+   "train_rows": 333,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s3": {
+   "scale": 15.421,
+   "kind": "iqr",
+   "train_rows": 339,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s4": {
+   "scale": 17.598000000000003,
+   "kind": "iqr",
+   "train_rows": 330,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s5": {
+   "scale": 10.401000000000003,
+   "kind": "iqr",
+   "train_rows": 335,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s6": {
+   "scale": 13.562000000000005,
+   "kind": "iqr",
+   "train_rows": 331,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s7": {
+   "scale": 12.400000000000006,
+   "kind": "iqr",
+   "train_rows": 351,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s8": {
+   "scale": 13.770999999999997,
+   "kind": "iqr",
+   "train_rows": 322,
+   "corpus": "beyondarena-core"
+  },
+  "ba-telemonitoring_parkinsons_biomedical_voice_measurements-s9": {
+   "scale": 18.9655,
+   "kind": "iqr",
+   "train_rows": 327,
+   "corpus": "beyondarena-core"
+  },
+  "ba-video_game_fps_prediction-s0": {
+   "scale": 0.4003905689595269,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-video_transcoding_time_prediction-s0": {
+   "scale": 1.7417405682301543,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-video_transcoding_time_prediction-s1": {
+   "scale": 1.5504344096641582,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-video_transcoding_time_prediction-s2": {
+   "scale": 1.6451558546416845,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-wine_quality-s0": {
+   "scale": 1.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "beyondarena-core"
+  },
+  "ba-wine_world_cost-s0": {
+   "scale": 0.8366841620784093,
+   "kind": "iqr",
+   "train_rows": 852,
+   "corpus": "beyondarena-core"
+  },
+  "mt-babies-prices-f0": {
+   "scale": 33.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-babies-prices-f1": {
+   "scale": 35.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-babies-prices-f2": {
+   "scale": 40.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-babies-prices-f3": {
+   "scale": 40.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-babies-prices-f4": {
+   "scale": 38.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-price-f0": {
+   "scale": 0.3831684199835905,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-price-f1": {
+   "scale": 0.38229426267752364,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-price-f2": {
+   "scale": 0.36569314648988094,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-price-f3": {
+   "scale": 0.3678287305480983,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-price-f4": {
+   "scale": 0.3693286596291325,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-readability-f0": {
+   "scale": 2.282499999999999,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-readability-f1": {
+   "scale": 2.3200000000000003,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-readability-f2": {
+   "scale": 2.299999999999999,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-readability-f3": {
+   "scale": 2.4924999999999997,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-book-readability-f4": {
+   "scale": 2.3099999999999996,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-mercari-marketplace-f0": {
+   "scale": 1.0360919316867756,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-mercari-marketplace-f1": {
+   "scale": 1.0360919316867756,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-mercari-marketplace-f2": {
+   "scale": 0.9244881875799029,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-mercari-marketplace-f3": {
+   "scale": 0.9490805546971459,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-mercari-marketplace-f4": {
+   "scale": 0.9490805546971459,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-montgomery-salaries-f0": {
+   "scale": 40787.7,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-montgomery-salaries-f1": {
+   "scale": 38630.409999999996,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-montgomery-salaries-f2": {
+   "scale": 39289.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-montgomery-salaries-f3": {
+   "scale": 36223.7875,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-montgomery-salaries-f4": {
+   "scale": 40651.340000000004,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-rotten-tomatoes-f0": {
+   "scale": 1.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-rotten-tomatoes-f1": {
+   "scale": 1.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-rotten-tomatoes-f2": {
+   "scale": 1.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-rotten-tomatoes-f3": {
+   "scale": 1.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-rotten-tomatoes-f4": {
+   "scale": 1.4000000000000004,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-scimagojr-impact-f0": {
+   "scale": 45.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-scimagojr-impact-f1": {
+   "scale": 40.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-scimagojr-impact-f2": {
+   "scale": 46.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-scimagojr-impact-f3": {
+   "scale": 45.25,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-scimagojr-impact-f4": {
+   "scale": 47.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-vancouver-salaries-f0": {
+   "scale": 31126.097500000003,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-vancouver-salaries-f1": {
+   "scale": 31212.357500000013,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-vancouver-salaries-f2": {
+   "scale": 30356.847500000003,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-vancouver-salaries-f3": {
+   "scale": 31872.28,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-vancouver-salaries-f4": {
+   "scale": 30926.5,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-video-games-sales-f0": {
+   "scale": 0.39,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-video-games-sales-f1": {
+   "scale": 0.38,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-video-games-sales-f2": {
+   "scale": 0.43,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-video-games-sales-f3": {
+   "scale": 0.43,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-video-games-sales-f4": {
+   "scale": 0.41,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-zomato-restaurants-f0": {
+   "scale": 0.6000000000000001,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-zomato-restaurants-f1": {
+   "scale": 0.6000000000000001,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-zomato-restaurants-f2": {
+   "scale": 0.5249999999999999,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-zomato-restaurants-f3": {
+   "scale": 0.6999999999999997,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "mt-zomato-restaurants-f4": {
+   "scale": 0.6000000000000001,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "multabench-core"
+  },
+  "st-aca-federal-upper-limits-wide-f0": {
+   "scale": 2.3584425300359726,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-aca-federal-upper-limits-wide-f1": {
+   "scale": 2.3192363157868385,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-aca-federal-upper-limits-wide-f2": {
+   "scale": 2.3426846489310265,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-aijob_ai-ml-ds-salaries-f0": {
+   "scale": 0.8141632080078125,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-aijob_ai-ml-ds-salaries-f1": {
+   "scale": 0.8790473937988281,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-aijob_ai-ml-ds-salaries-f2": {
+   "scale": 0.759868860244751,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-antenna-structure-registration-f0": {
+   "scale": 0.9950629472732544,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-antenna-structure-registration-f1": {
+   "scale": 1.0301737785339355,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-antenna-structure-registration-f2": {
+   "scale": 0.9874970316886902,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-awarded-grants-f0": {
+   "scale": 1.90541672706604,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-awarded-grants-f1": {
+   "scale": 2.0579700469970703,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-awarded-grants-f2": {
+   "scale": 1.8683311939239502,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-beer-ratings-f0": {
+   "scale": 0.46027809381484985,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-beer-ratings-f1": {
+   "scale": 0.4822480082511902,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-beer-ratings-f2": {
+   "scale": 0.4669082760810852,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-broadband-availability-f0": {
+   "scale": 33.52499961853027,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-broadband-availability-f1": {
+   "scale": 35.72500419616699,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-broadband-availability-f2": {
+   "scale": 30.84999942779541,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-california-houses-f0": {
+   "scale": 0.6009581089019775,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-california-houses-f1": {
+   "scale": 0.6228616237640381,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-california-houses-f2": {
+   "scale": 0.6282572746276855,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-child-adult-healthcare-quality-f0": {
+   "scale": 39.22499895095825,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-child-adult-healthcare-quality-f1": {
+   "scale": 38.1499981880188,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-child-adult-healthcare-quality-f2": {
+   "scale": 38.75000047683716,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-china-overseas-finance-inventory-f0": {
+   "scale": 2.076696753501892,
+   "kind": "iqr",
+   "train_rows": 366,
+   "corpus": "strable-core"
+  },
+  "st-china-overseas-finance-inventory-f1": {
+   "scale": 2.270602226257324,
+   "kind": "iqr",
+   "train_rows": 367,
+   "corpus": "strable-core"
+  },
+  "st-china-overseas-finance-inventory-f2": {
+   "scale": 2.2335922718048096,
+   "kind": "iqr",
+   "train_rows": 367,
+   "corpus": "strable-core"
+  },
+  "st-clear-corpus-f0": {
+   "scale": 1.5414192639291286,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-clear-corpus-f1": {
+   "scale": 1.491458885371685,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-clear-corpus-f2": {
+   "scale": 1.577113762497902,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-college-creditcard-marketing-f0": {
+   "scale": 4.999770641326904,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-college-creditcard-marketing-f1": {
+   "scale": 5.415127158164978,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-college-creditcard-marketing-f2": {
+   "scale": 5.428506255149841,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-college-deposit-product-marketing-f0": {
+   "scale": 1.621618390083313,
+   "kind": "iqr",
+   "train_rows": 906,
+   "corpus": "strable-core"
+  },
+  "st-college-deposit-product-marketing-f1": {
+   "scale": 1.5170574188232422,
+   "kind": "iqr",
+   "train_rows": 906,
+   "corpus": "strable-core"
+  },
+  "st-college-deposit-product-marketing-f2": {
+   "scale": 1.5530015230178833,
+   "kind": "iqr",
+   "train_rows": 906,
+   "corpus": "strable-core"
+  },
+  "st-colleges-and-universities-f0": {
+   "scale": 0.8088680803775787,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-colleges-and-universities-f1": {
+   "scale": 0.8380979895591736,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-colleges-and-universities-f2": {
+   "scale": 0.7490664422512054,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-commitments-in-trust-funds-f0": {
+   "scale": 21.6652889251709,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-commitments-in-trust-funds-f1": {
+   "scale": 22.131662130355835,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-commitments-in-trust-funds-f2": {
+   "scale": 21.99178409576416,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-community-banking_wide-f0": {
+   "scale": 22.182501792907715,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-community-banking_wide-f1": {
+   "scale": 21.81999683380127,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-community-banking_wide-f2": {
+   "scale": 22.514999389648438,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-conflict-events_wide-f0": {
+   "scale": 2.776472330093384,
+   "kind": "iqr",
+   "train_rows": 1013,
+   "corpus": "strable-core"
+  },
+  "st-conflict-events_wide-f1": {
+   "scale": 2.644120693206787,
+   "kind": "iqr",
+   "train_rows": 1013,
+   "corpus": "strable-core"
+  },
+  "st-conflict-events_wide-f2": {
+   "scale": 2.4917798042297363,
+   "kind": "iqr",
+   "train_rows": 1014,
+   "corpus": "strable-core"
+  },
+  "st-contract-awards-investment-project-financing-f0": {
+   "scale": 2.940829038619995,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-contract-awards-investment-project-financing-f1": {
+   "scale": 2.833395004272461,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-contract-awards-investment-project-financing-f2": {
+   "scale": 3.0045363903045654,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-contributions-to-financial-intermediary-funds-f0": {
+   "scale": 151.54656600952148,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-contributions-to-financial-intermediary-funds-f1": {
+   "scale": 153.61947631835938,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-contributions-to-financial-intermediary-funds-f2": {
+   "scale": 159.29597282409668,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-corporate-procurement-contract-awards-f0": {
+   "scale": 0.5647635459899902,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-corporate-procurement-contract-awards-f1": {
+   "scale": 0.5872900485992432,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-corporate-procurement-contract-awards-f2": {
+   "scale": 0.5142786502838135,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-covid-clinical-trials-f0": {
+   "scale": 1.3254802227020264,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-covid-clinical-trials-f1": {
+   "scale": 1.3617459535598755,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-covid-clinical-trials-f2": {
+   "scale": 1.2895210981369019,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-disbursements-in-trust-funds-f0": {
+   "scale": 0.19611945282667875,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-disbursements-in-trust-funds-f1": {
+   "scale": 0.20116019900888205,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-disbursements-in-trust-funds-f2": {
+   "scale": 0.18846718966960907,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-discretionary-grant-f0": {
+   "scale": 3.3366594314575195,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-discretionary-grant-f1": {
+   "scale": 3.0056304931640625,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-discretionary-grant-f2": {
+   "scale": 3.1968677043914795,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-generating-plants-f0": {
+   "scale": 3.5319676399230957,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-generating-plants-f1": {
+   "scale": 3.664309024810791,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-generating-plants-f2": {
+   "scale": 3.7651875019073486,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-retail-service-territories-f0": {
+   "scale": 2.9681355953216553,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-retail-service-territories-f1": {
+   "scale": 2.888820171356201,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-electric-retail-service-territories-f2": {
+   "scale": 2.943108081817627,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-external-clinician-dashboard-f0": {
+   "scale": 5.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-external-clinician-dashboard-f1": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-external-clinician-dashboard-f2": {
+   "scale": 4.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-cash-transfers-f0": {
+   "scale": 3.1984878182411194,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-cash-transfers-f1": {
+   "scale": 3.381545662879944,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-cash-transfers-f2": {
+   "scale": 3.3686728477478027,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-commitments-f0": {
+   "scale": 3.038661479949951,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-commitments-f1": {
+   "scale": 3.1388230323791504,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-commitments-f2": {
+   "scale": 2.8073596954345703,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-funding-decisions-f0": {
+   "scale": 3.0574402809143066,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-funding-decisions-f1": {
+   "scale": 3.2765345573425293,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-intermediary-funds-funding-decisions-f2": {
+   "scale": 3.0004096031188965,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-management-f0": {
+   "scale": 5.275499105453491,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-management-f1": {
+   "scale": 10.706189155578613,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-financial-management-f2": {
+   "scale": 10.693877935409546,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-first-time-nadac-rates-f0": {
+   "scale": 2.6891550421714783,
+   "kind": "iqr",
+   "train_rows": 753,
+   "corpus": "strable-core"
+  },
+  "st-first-time-nadac-rates-f1": {
+   "scale": 3.0210603177547455,
+   "kind": "iqr",
+   "train_rows": 753,
+   "corpus": "strable-core"
+  },
+  "st-first-time-nadac-rates-f2": {
+   "scale": 2.9393995199352503,
+   "kind": "iqr",
+   "train_rows": 754,
+   "corpus": "strable-core"
+  },
+  "st-food-prices_wide-f0": {
+   "scale": 1.3585556969046593,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-food-prices_wide-f1": {
+   "scale": 1.2734122797846794,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-food-prices_wide-f2": {
+   "scale": 1.4918051734566689,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-foreign-gift-and-contract-f0": {
+   "scale": 3.8798038959503174,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-foreign-gift-and-contract-f1": {
+   "scale": 3.7614054679870605,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-foreign-gift-and-contract-f2": {
+   "scale": 3.84885573387146,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-funding-f0": {
+   "scale": 3.4399614334106445,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-funding-f1": {
+   "scale": 3.532053232192993,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-funding-f2": {
+   "scale": 3.376828193664551,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-requirement-and-funding-f0": {
+   "scale": 172.1114730834961,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-requirement-and-funding-f1": {
+   "scale": 158.80755996704102,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-fts-requirement-and-funding-f2": {
+   "scale": 157.80463409423828,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-gainful-employment-f0": {
+   "scale": 6.725000023841858,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-gainful-employment-f1": {
+   "scale": 6.807499706745148,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-gainful-employment-f2": {
+   "scale": 7.049999952316284,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-dams-database-f0": {
+   "scale": 4.407268792390823,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-dams-database-f1": {
+   "scale": 4.502345234155655,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-dams-database-f2": {
+   "scale": 4.050697952508926,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-power-plant-f0": {
+   "scale": 2.6246562004089355,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-power-plant-f1": {
+   "scale": 2.70805025100708,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-global-power-plant-f2": {
+   "scale": 2.8362478017807007,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-grant-f0": {
+   "scale": 3.2004306316375732,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-grant-f1": {
+   "scale": 3.216369390487671,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-grant-f2": {
+   "scale": 3.064724922180176,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-health-professional-shortage-areas-f0": {
+   "scale": 6.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-health-professional-shortage-areas-f1": {
+   "scale": 6.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-health-professional-shortage-areas-f2": {
+   "scale": 6.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-historic-perimeters-wildfires-f0": {
+   "scale": 3.9423914551734924,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-historic-perimeters-wildfires-f1": {
+   "scale": 3.8346221446990967,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-historic-perimeters-wildfires-f2": {
+   "scale": 3.9885931611061096,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-hospitals-f0": {
+   "scale": 1.9629077911376953,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-hospitals-f1": {
+   "scale": 1.9169225692749023,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-hospitals-f2": {
+   "scale": 2.0386195182800293,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ibrd-statement-loans-guarantees-f0": {
+   "scale": 229.57395935058594,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ibrd-statement-loans-guarantees-f1": {
+   "scale": 227.58826446533203,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ibrd-statement-loans-guarantees-f2": {
+   "scale": 235.8577995300293,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ida-statement-credits-grants-guarantees-f0": {
+   "scale": 172.6851463317871,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ida-statement-credits-grants-guarantees-f1": {
+   "scale": 186.5285873413086,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ida-statement-credits-grants-guarantees-f2": {
+   "scale": 184.55621337890625,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-advisory-services-projects-f0": {
+   "scale": 51.17900848388672,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-advisory-services-projects-f1": {
+   "scale": 50.272674560546875,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-advisory-services-projects-f2": {
+   "scale": 52.046443939208984,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-investment-service-projects-f0": {
+   "scale": 1.6274561882019043,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-investment-service-projects-f1": {
+   "scale": 1.5339303016662598,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-ifc-investment-service-projects-f2": {
+   "scale": 1.5431009531021118,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-entity-f0": {
+   "scale": 2.9604060649871826,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-entity-f1": {
+   "scale": 3.0506999492645264,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-entity-f2": {
+   "scale": 2.7867472171783447,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-project-f0": {
+   "scale": 3.543647527694702,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-project-f1": {
+   "scale": 3.388294219970703,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-industry-payments-project-f2": {
+   "scale": 3.8336148262023926,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-insurance-company-complaints-f0": {
+   "scale": 2.7893447401362588,
+   "kind": "std",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-insurance-company-complaints-f1": {
+   "scale": 2.771736498442267,
+   "kind": "std",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-insurance-company-complaints-f2": {
+   "scale": 2.820599229690486,
+   "kind": "std",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-journal-ranking_wide-f0": {
+   "scale": 1.7332390546798706,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-journal-ranking_wide-f1": {
+   "scale": 1.6668212413787842,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-journal-ranking_wide-f2": {
+   "scale": 1.6274561882019043,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-local-government-renewable-action-f0": {
+   "scale": 3.759567081928253,
+   "kind": "iqr",
+   "train_rows": 888,
+   "corpus": "strable-core"
+  },
+  "st-local-government-renewable-action-f1": {
+   "scale": 3.5170572996139526,
+   "kind": "iqr",
+   "train_rows": 889,
+   "corpus": "strable-core"
+  },
+  "st-local-government-renewable-action-f2": {
+   "scale": 3.5256495475769043,
+   "kind": "iqr",
+   "train_rows": 889,
+   "corpus": "strable-core"
+  },
+  "st-local-law-enforcements-f0": {
+   "scale": 1.5755362510681152,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-local-law-enforcements-f1": {
+   "scale": 1.5131693482398987,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-local-law-enforcements-f2": {
+   "scale": 1.3862943649291992,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-managed-care-enrollment-f0": {
+   "scale": 5.32496976852417,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-managed-care-enrollment-f1": {
+   "scale": 5.284948110580444,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-managed-care-enrollment-f2": {
+   "scale": 5.197283983230591,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-media-ranking_wide-f0": {
+   "scale": 18.75,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-media-ranking_wide-f1": {
+   "scale": 19.0,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-media-ranking_wide-f2": {
+   "scale": 19.5625,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-medically-underserved-areas-populations-f0": {
+   "scale": 9.124999046325684,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-medically-underserved-areas-populations-f1": {
+   "scale": 10.550000190734863,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-medically-underserved-areas-populations-f2": {
+   "scale": 8.725000381469727,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-mercari-f0": {
+   "scale": 0.9162907600402832,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-mercari-f1": {
+   "scale": 1.0360918045043945,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-mercari-f2": {
+   "scale": 0.9162907600402832,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-meta-critic_whisky-f0": {
+   "scale": 0.48999977111816406,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-meta-critic_whisky-f1": {
+   "scale": 0.5199995040893555,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-meta-critic_whisky-f2": {
+   "scale": 0.48999977111816406,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-miga-issued-projects-f0": {
+   "scale": 298.4165229797363,
+   "kind": "iqr",
+   "train_rows": 412,
+   "corpus": "strable-core"
+  },
+  "st-miga-issued-projects-f1": {
+   "scale": 291.6025390625,
+   "kind": "iqr",
+   "train_rows": 413,
+   "corpus": "strable-core"
+  },
+  "st-miga-issued-projects-f2": {
+   "scale": 298.94776916503906,
+   "kind": "iqr",
+   "train_rows": 413,
+   "corpus": "strable-core"
+  },
+  "st-mlr-summary-reports-f0": {
+   "scale": 0.08039045333862305,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-mlr-summary-reports-f1": {
+   "scale": 0.07717037200927734,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-mlr-summary-reports-f2": {
+   "scale": 0.07830643653869629,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-museums-f0": {
+   "scale": 12.773789882659912,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-museums-f1": {
+   "scale": 12.573198318481445,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-museums-f2": {
+   "scale": 12.756879329681396,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-national-average-drug-acquisition-cost-f0": {
+   "scale": 3.6111103892326355,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-national-average-drug-acquisition-cost-f1": {
+   "scale": 3.725594013929367,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-national-average-drug-acquisition-cost-f2": {
+   "scale": 3.860669583082199,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-oil-natural-gas-platform-f0": {
+   "scale": 1.1631505489349365,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-oil-natural-gas-platform-f1": {
+   "scale": 1.1614131927490234,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-oil-natural-gas-platform-f2": {
+   "scale": 1.256836175918579,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-pol-terminal-f0": {
+   "scale": 35.1501350402832,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-pol-terminal-f1": {
+   "scale": 36.53231334686279,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-pol-terminal-f2": {
+   "scale": 37.07847213745117,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-power-plants-f0": {
+   "scale": 3.428552895784378,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-power-plants-f1": {
+   "scale": 3.401197463274002,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-power-plants-f2": {
+   "scale": 3.3198042511940002,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-prison-boundaries-f0": {
+   "scale": 4.363438129425049,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-prison-boundaries-f1": {
+   "scale": 4.261688232421875,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-prison-boundaries-f2": {
+   "scale": 4.572411775588989,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f0": {
+   "scale": 2.2698404788970947,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f1": {
+   "scale": 2.3089425563812256,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-recipient-executed-grants-commitments-disbursements-f2": {
+   "scale": 2.20829439163208,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-schools-f0": {
+   "scale": 0.4124179482460022,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-schools-f1": {
+   "scale": 0.4183495044708252,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-schools-f2": {
+   "scale": 0.41998207569122314,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-sf-building-permits-f0": {
+   "scale": 1.9459102153778076,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-sf-building-permits-f1": {
+   "scale": 2.079441547393799,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-sf-building-permits-f2": {
+   "scale": 2.079441547393799,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-summary-of-deposit_wide-f0": {
+   "scale": 1.7762043476104736,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-summary-of-deposit_wide-f1": {
+   "scale": 1.7968072891235352,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-summary-of-deposit_wide-f2": {
+   "scale": 1.8263750076293945,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-tax-incentives-f0": {
+   "scale": 1664.0,
+   "kind": "iqr",
+   "train_rows": 605,
+   "corpus": "strable-core"
+  },
+  "st-tax-incentives-f1": {
+   "scale": 1664.0,
+   "kind": "iqr",
+   "train_rows": 605,
+   "corpus": "strable-core"
+  },
+  "st-tax-incentives-f2": {
+   "scale": 1664.0,
+   "kind": "iqr",
+   "train_rows": 606,
+   "corpus": "strable-core"
+  },
+  "st-terms-cc-plans-f0": {
+   "scale": 4.75,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-terms-cc-plans-f1": {
+   "scale": 5.299999237060547,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-terms-cc-plans-f2": {
+   "scale": 5.649999618530273,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-total-contributions-ibrd-ida-ifc-f0": {
+   "scale": 2.489103317260742,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-total-contributions-ibrd-ida-ifc-f1": {
+   "scale": 2.44758677482605,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-total-contributions-ibrd-ida-ifc-f2": {
+   "scale": 2.4442191123962402,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-transmission-towers-f0": {
+   "scale": 1.42780339717865,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-transmission-towers-f1": {
+   "scale": 1.4425888061523438,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-transmission-towers-f2": {
+   "scale": 1.4837189316749573,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-us-school-bus-fleet-f0": {
+   "scale": 1.466336965560913,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-us-school-bus-fleet-f1": {
+   "scale": 1.1786549091339111,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-us-school-bus-fleet-f2": {
+   "scale": 1.3862943649291992,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-vehicles-f0": {
+   "scale": 8250.0,
+   "kind": "iqr",
+   "train_rows": 825,
+   "corpus": "strable-core"
+  },
+  "st-vehicles-f1": {
+   "scale": 8500.0,
+   "kind": "iqr",
+   "train_rows": 825,
+   "corpus": "strable-core"
+  },
+  "st-vehicles-f2": {
+   "scale": 8000.0,
+   "kind": "iqr",
+   "train_rows": 826,
+   "corpus": "strable-core"
+  },
+  "st-wine-dataset-f0": {
+   "scale": 0.9167909622192383,
+   "kind": "iqr",
+   "train_rows": 860,
+   "corpus": "strable-core"
+  },
+  "st-wine-dataset-f1": {
+   "scale": 0.836683988571167,
+   "kind": "iqr",
+   "train_rows": 860,
+   "corpus": "strable-core"
+  },
+  "st-wine-dataset-f2": {
+   "scale": 0.836683988571167,
+   "kind": "iqr",
+   "train_rows": 860,
+   "corpus": "strable-core"
+  },
+  "st-workforce-demographics-wide-f0": {
+   "scale": 21.03399658203125,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-workforce-demographics-wide-f1": {
+   "scale": 20.543500900268555,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  },
+  "st-workforce-demographics-wide-f2": {
+   "scale": 21.864002227783203,
+   "kind": "iqr",
+   "train_rows": 1024,
+   "corpus": "strable-core"
+  }
+ }
+}

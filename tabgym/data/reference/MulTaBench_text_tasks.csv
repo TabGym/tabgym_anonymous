@@ -1,0 +1,21 @@
+slug,dataset_id,target,task_type,problem_type,num_rows,num_features,num_classes,modality,eligible,exclusion_reason,kaggle_version
+multabench-fake-job-posting,BIN_TEXT_PROFESSIONAL_FAKE_JOB_POSTING,fraudulent,cls,binary,12725,5,2,text,True,,1
+multabench-jigsaw-toxicity,BIN_TEXT_SOCIAL_JIGSAW_TOXICITY,Is Toxic,cls,binary,100000,31,2,text,True,,1
+multabench-kickstarter-funding,BIN_TEXT_PROFESSIONAL_KICKSTARTER_FUNDING,Funding Status,cls,binary,86502,9,2,text,True,,1
+multabench-data-scientist-salary,MUL_TEXT_PROFESSIONAL_DATA_SCIENTIST_SALARY,salary,cls,multiclass,15841,6,6,text,True,,1
+multabench-michelin-restaurants,MUL_TEXT_FOOD_MICHELIN_GUIDE_RESTAURANTS,Award,cls,multiclass,18843,11,5,text,True,,1
+multabench-product-sentiment,MUL_TEXT_CONSUMER_PRODUCT_SENTIMENT,Sentiment,cls,multiclass,5091,2,4,text,True,,1
+multabench-spotify-genres,MUL_TEXT_SOCIAL_SPOTIFY_GENRES,track_genre,cls,multiclass,114000,18,114,text,False,114 classes exceed the 10-class cap,1
+multabench-us-accidents,MUL_TEXT_TRANSPORTATION_US_ACCIDENTS_MARCH23,Severity,cls,multiclass,100001,44,4,text,True,,1
+multabench-wine-review,MUL_TEXT_FOOD_WINE_REVIEW,variety,cls,multiclass,84123,5,30,text,False,30 classes exceed the 10-class cap,1
+multabench-women-clothing-review,MUL_TEXT_CONSUMER_WOMEN_ECOMMERCE_CLOTHING_REVIEW,Rating,cls,multiclass,18788,10,5,text,True,,1
+multabench-babies-prices,REG_TEXT_CONSUMER_BABIES_R_US_PRICES,price,reg,regression,5085,12,,text,True,,1
+multabench-book-price,REG_TEXT_CONSUMER_BOOK_PRICE_PREDICTION,Price in USD,reg,regression,4989,8,,text,True,,1
+multabench-book-readability,REG_TEXT_SOCIAL_BOOK_READABILITY_CLEAR,New Dale Chall Readability Formula,reg,regression,4724,30,,text,True,,1
+multabench-mercari-marketplace,REG_TEXT_CONSUMER_MERCARI_ONLINE_MARKETPLACE,log_price,reg,regression,100000,9,,text,True,,1
+multabench-montgomery-salaries,REG_TEXT_PROFESSIONAL_EMPLOYEE_SALARY_MONTGOMERY,current_annual_salary,reg,regression,9228,11,,text,True,,1
+multabench-scimagojr-impact,REG_TEXT_PROFESSIONAL_SCIMAGOJR_ACADEMIC_IMPACT,H index,reg,regression,31136,22,,text,True,,1
+multabench-rotten-tomatoes,REG_TEXT_SOCIAL_MOVIES_ROTTEN_TOMATOES,RatingValue,reg,regression,7158,15,,text,True,,1
+multabench-vancouver-salaries,REG_TEXT_PROFESSIONAL_EMPLOYEE_RENUMERATION_VANCOUBER,remuneration,reg,regression,44574,5,,text,True,,1
+multabench-video-games-sales,REG_TEXT_SOCIAL_VIDEO_GAMES_SALES,Global_Sales,reg,regression,16598,5,,text,True,,1
+multabench-zomato-restaurants,REG_TEXT_FOOD_ZOMATO_RESTAURANTS,rate,reg,regression,41665,15,,text,True,,1
