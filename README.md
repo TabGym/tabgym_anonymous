@@ -20,8 +20,7 @@ We scale up to double the size of the largest existing TLM, and introduce a dist
 
 Combining these, our best model, TabGym-27B, outperforms state-of-the-art TFMs in both classification and regression: up to 256-shot on semantic tables (tables with text features), and up to 64-shot on purely numeric tables.
 
-
-
+![Elo by number of shots for classification and regression on semantic and numeric tables](docs/static/images/results.png)
 
 ## Layout
 
