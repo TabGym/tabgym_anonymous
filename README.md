@@ -4,6 +4,7 @@ Anonymous code for the submission **TabGym: Advancing Few-Shot Tabular Learning 
 
 Tabular foundation models (TFMs) are pretrained and evaluated on tasks with thousands of labeled rows (shots) or more.
 In few-shot settings where statistical evidence is scarce, a crucial complementary signal lies in column names and table semantics, which leading TFMs do not natively leverage.
+
 Tabular language models (TLMs), LLMs post-trained on tabular data, can exploit these priors.
 Yet existing approaches remain largely limited to classification up to 32-shot, while struggling to scale and underperforming on regression.
 We introduce **TabGym**, a unified framework for post-training and evaluating TLMs on few-shot tabular learning.
