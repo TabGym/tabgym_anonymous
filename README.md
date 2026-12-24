@@ -11,8 +11,7 @@ a distribution over 100 bins for regression.
 
 ## Results
 
-Classification Elo against the number of training tables (Qwen3.5-2B) and against model size
-(Qwen3.5 models).
+Elo against the number of training tables and against model size.
 
 ![Classification Elo against training tables and model size](docs/static/images/scaling.png)
 
@@ -21,23 +20,21 @@ is the expected value of its distribution over the bins.
 
 ![Regression with 100 bins of the standardized target](docs/static/images/regression.png)
 
-`results/elo.csv` holds the ratings of each model.
-
 ## Layout
 
 ```
 tabgym/                 the Python package
     post_training/      LoRA post-training: trainer, schedule, the `tabgym` command
-    benchmark/          scorers for LLMs and tabular baselines, metrics, Elo fit
+    benchmark/          scorers, metrics, Elo fit
     leaderboard/        rating tables and reports
     data/               corpora, few-shot sampling, table descriptions
     prompting/          prompt templates and tokenization
     core/               configs, paths, ids, artifacts, answer targets
 configs/
-    post_training/      training recipes of the paper, renders of the validation set
+    post_training/      training recipes
     benchmark/          evaluation renders of the paper
 figures/                figure scripts
-tools/                  writers of configs and corpora, analysis scripts
+tools/                  config and corpus writers, analysis scripts
 results/elo.csv         Elo ratings of the paper
 docs/static/images/     images of this file
 test/                   tests
