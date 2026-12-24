@@ -2,23 +2,25 @@
 
 Anonymous code for the submission **TabGym: Advancing Few-Shot Tabular Learning with Tabular Language Models**.
 
+Tabular foundation models (TFMs) are pretrained and evaluated on tasks with thousands of labeled rows (shots) or more.
+In few-shot settings where statistical evidence is scarce, a crucial complementary signal lies in column names and table semantics, which leading TFMs do not natively leverage.
+Tabular language models (TLMs), LLMs post-trained on tabular data, can exploit these priors.
+Yet existing approaches remain largely limited to classification up to 32-shot, while struggling to scale and underperforming on regression.
+We introduce \textbf{TabGym}, a unified framework for post-training and evaluating TLMs on few-shot tabular learning.
+Across over 200 training runs, we vary 13 different design axes to study scaling laws, analyze the use of semantic priors, and establish best practices for TLM training.
+
 ![A table, its prompt and the class probabilities that the LLM gives in one forward pass](docs/static/images/method.png)
 
-TabGym is a framework for post-training and evaluation of open-weight LLMs on few-shot tabular
-prediction. A table becomes a text prompt that holds the labeled rows and one query row. The model
-gives the answer of the query row in one forward pass: class probabilities for classification, and
-a distribution over 100 bins for regression.
-
-## Results
-
-Elo against the number of training tables and against model size.
-
-![Classification Elo against training tables and model size](docs/static/images/scaling.png)
-
-For regression, the model predicts one of 100 bins of the standardized target, and the prediction
-is the expected value of its distribution over the bins.
-
 ![Regression with 100 bins of the standardized target](docs/static/images/regression.png)
+
+We scale up to double the size of the largest existing TLM, and introduce a distributional regression approach along with generated high-level table descriptions.
+
+![Elo against training tables and model size](docs/static/images/scaling.png)
+
+Combining these, our best model, TabGym-27B, outperforms state-of-the-art TFMs in both classification and regression: up to 256-shot on semantic tables (tables with text features), and up to 64-shot on purely numeric tables.
+
+
+
 
 ## Layout
 
